@@ -1,0 +1,44 @@
+{
+  "user_id": "K2a6qOZfnEaO",
+  "player_name": "Alex Thompson",
+  "total_points": 3.429,
+  "events_played": 1,
+  "best_finish": 14,
+  "regions": [
+    "NI"
+  ],
+  "team": "Maghera Wargaming",
+  "events": [
+    {
+      "event_id": "nXJFqAguUQDp",
+      "prefix": "nXJFqAguUQDp",
+      "event_name": "The MagherWaagh!",
+      "date": "2026-06-13",
+      "region": "NI",
+      "field_size": 14,
+      "rounds": 3,
+      "placing": 14,
+      "max_points": 48,
+      "points": 3.429,
+      "faction": "Astra Militarum",
+      "team": "Maghera Wargaming",
+      "forced": false,
+      "wins": 0,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Astra Militarum",
+      "points": 3.429,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 0.0,
+      "x1_points": 0
+    }
+  ],
+  "rank": 513
+}

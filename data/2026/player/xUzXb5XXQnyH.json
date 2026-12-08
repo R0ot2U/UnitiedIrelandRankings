@@ -1,0 +1,63 @@
+{
+  "user_id": "xUzXb5XXQnyH",
+  "player_name": "Liam Dooley",
+  "total_points": 60.967,
+  "events_played": 2,
+  "best_finish": 64,
+  "regions": [
+    "ROI"
+  ],
+  "team": "Insurance Fraud",
+  "events": [
+    {
+      "event_id": "ObdchVGpEPEb",
+      "prefix": "broadsword_wargaming_40k_seasonal_major_x_ObdchVGpEPEb",
+      "event_name": "Broadsword Wargaming 40K Seasonal Major X",
+      "date": "2026-11-21",
+      "region": "ROI",
+      "field_size": 99,
+      "rounds": 5,
+      "placing": 75,
+      "max_points": 100,
+      "points": 25.253,
+      "faction": "Chaos Space Marines",
+      "team": "Insurance Fraud",
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    },
+    {
+      "event_id": "aMoYfY6J6Omo",
+      "prefix": "broadsword_wargaming_40k_itc_seasonal_major_ix_aMoYfY6J6Omo",
+      "event_name": "Broadsword Wargaming 40K ITC Seasonal Major IX",
+      "date": "2026-03-21",
+      "region": "ROI",
+      "field_size": 98,
+      "rounds": 5,
+      "placing": 64,
+      "max_points": 100,
+      "points": 35.714,
+      "faction": "Chaos Space Marines",
+      "team": null,
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Chaos Space Marines",
+      "points": 60.967,
+      "events_played": 2,
+      "games_played": 10,
+      "win_rate": 0.4,
+      "x1_points": 0
+    }
+  ],
+  "rank": 248
+}

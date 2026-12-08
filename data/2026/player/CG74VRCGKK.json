@@ -1,0 +1,71 @@
+{
+  "user_id": "CG74VRCGKK",
+  "player_name": "Russell Banks",
+  "total_points": 49.7,
+  "events_played": 2,
+  "best_finish": 10,
+  "regions": [
+    "ROI"
+  ],
+  "team": "Tuff Knutz",
+  "events": [
+    {
+      "event_id": "u2LuTC8Yr1bX",
+      "prefix": "u2LuTC8Yr1bX",
+      "event_name": "Underworld Gaming: Galaxy Purge",
+      "date": "2026-07-26",
+      "region": "ROI",
+      "field_size": 20,
+      "rounds": 3,
+      "placing": 10,
+      "max_points": 54,
+      "points": 29.7,
+      "faction": "Space Marines (Astartes)",
+      "team": "Tuff Knutz",
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "counts": true
+    },
+    {
+      "event_id": "8Z9mzqxPbEDM",
+      "prefix": "8Z9mzqxPbEDM",
+      "event_name": "Galaxy Purge",
+      "date": "2026-04-26",
+      "region": "ROI",
+      "field_size": 24,
+      "rounds": 3,
+      "placing": 17,
+      "max_points": 60,
+      "points": 20.0,
+      "faction": "Chaos Space Marines",
+      "team": "Tuff Knutz",
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Space Marines (Astartes)",
+      "points": 29.7,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 0.6667,
+      "x1_points": 1
+    },
+    {
+      "faction": "Chaos Space Marines",
+      "points": 20.0,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 0.3333,
+      "x1_points": 0
+    }
+  ],
+  "rank": 276
+}

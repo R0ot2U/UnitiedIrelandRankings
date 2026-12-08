@@ -1,0 +1,44 @@
+{
+  "user_id": "ulOj4MXK2jP1",
+  "player_name": "Adam Drake",
+  "total_points": 42.5,
+  "events_played": 1,
+  "best_finish": 8,
+  "regions": [
+    "ROI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "7j34USMqfVdA",
+      "prefix": "7j34USMqfVdA",
+      "event_name": "Sandbox RTT & 11th Edition Launch Celebration Group 1",
+      "date": "2026-07-18",
+      "region": "ROI",
+      "field_size": 24,
+      "rounds": 3,
+      "placing": 8,
+      "max_points": 60,
+      "points": 42.5,
+      "faction": "T'au Empire",
+      "team": null,
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "T'au Empire",
+      "points": 42.5,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 0.6667,
+      "x1_points": 1
+    }
+  ],
+  "rank": 301
+}

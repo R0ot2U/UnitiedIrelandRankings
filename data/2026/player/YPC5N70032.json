@@ -1,0 +1,90 @@
+{
+  "user_id": "YPC5N70032",
+  "player_name": "Graeme Aiken",
+  "total_points": 145.961,
+  "events_played": 3,
+  "best_finish": 10,
+  "regions": [
+    "NI"
+  ],
+  "team": "Exploding Dice",
+  "events": [
+    {
+      "event_id": "lpUy1qWvgwlx",
+      "prefix": "lpUy1qWvgwlx",
+      "event_name": "ED Single Day 40K Oct 2026",
+      "date": "2026-10-24",
+      "region": "NI",
+      "field_size": 22,
+      "rounds": 3,
+      "placing": 13,
+      "max_points": 54,
+      "points": 24.545,
+      "faction": "Adeptus Custodes",
+      "team": "Exploding Dice",
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    },
+    {
+      "event_id": "2K77Ck5lQLUE",
+      "prefix": "2K77Ck5lQLUE",
+      "event_name": "Frontal Assault",
+      "date": "2026-02-21",
+      "region": "NI",
+      "field_size": 57,
+      "rounds": 5,
+      "placing": 12,
+      "max_points": 100,
+      "points": 80.702,
+      "faction": "Tyranids",
+      "team": null,
+      "forced": false,
+      "wins": 3,
+      "draws": 1,
+      "losses": 1,
+      "counts": true
+    },
+    {
+      "event_id": "1fKDXYIXB8ap",
+      "prefix": "1fKDXYIXB8ap",
+      "event_name": "ED Single Day 40K Event Series January 2026",
+      "date": "2026-01-18",
+      "region": "NI",
+      "field_size": 28,
+      "rounds": 3,
+      "placing": 10,
+      "max_points": 60,
+      "points": 40.714,
+      "faction": "Adeptus Custodes",
+      "team": null,
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Tyranids",
+      "points": 80.702,
+      "events_played": 1,
+      "games_played": 5,
+      "win_rate": 0.7,
+      "x1_points": 2
+    },
+    {
+      "faction": "Adeptus Custodes",
+      "points": 65.259,
+      "events_played": 2,
+      "games_played": 6,
+      "win_rate": 0.5,
+      "x1_points": 1
+    }
+  ],
+  "rank": 107
+}

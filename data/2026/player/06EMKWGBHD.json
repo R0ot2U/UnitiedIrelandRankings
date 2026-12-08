@@ -1,0 +1,82 @@
+{
+  "user_id": "06EMKWGBHD",
+  "player_name": "Scott Nelson",
+  "total_points": 199.911,
+  "events_played": 3,
+  "best_finish": 4,
+  "regions": [
+    "NI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "UJeD8FTdEbUF",
+      "prefix": "warpstorm_3_UJeD8FTdEbUF",
+      "event_name": "Warpstorm 3",
+      "date": "2026-10-03",
+      "region": "NI",
+      "field_size": 48,
+      "rounds": 5,
+      "placing": 4,
+      "max_points": 100,
+      "points": 93.75,
+      "faction": "T'au Empire",
+      "team": null,
+      "forced": false,
+      "wins": 4,
+      "draws": 0,
+      "losses": 1,
+      "counts": true
+    },
+    {
+      "event_id": "1PpZD9LRYLI6",
+      "prefix": "exploding_dice_40k_gt_2026_1PpZD9LRYLI6",
+      "event_name": "Exploding Dice 40K GT 2026",
+      "date": "2026-08-29",
+      "region": "NI",
+      "field_size": 32,
+      "rounds": 5,
+      "placing": 10,
+      "max_points": 100,
+      "points": 71.875,
+      "faction": "T'au Empire",
+      "team": null,
+      "forced": false,
+      "wins": 2,
+      "draws": 2,
+      "losses": 1,
+      "counts": true
+    },
+    {
+      "event_id": "NxXFuKF8loah",
+      "prefix": "NxXFuKF8loah",
+      "event_name": "ED Single Day 40K Event Series March 2026",
+      "date": "2026-03-28",
+      "region": "NI",
+      "field_size": 28,
+      "rounds": 3,
+      "placing": 13,
+      "max_points": 60,
+      "points": 34.286,
+      "faction": "T'au Empire",
+      "team": null,
+      "forced": false,
+      "wins": 1,
+      "draws": 1,
+      "losses": 1,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "T'au Empire",
+      "points": 199.911,
+      "events_played": 3,
+      "games_played": 13,
+      "win_rate": 0.6538,
+      "x1_points": 5
+    }
+  ],
+  "rank": 60
+}

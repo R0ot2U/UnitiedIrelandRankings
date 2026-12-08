@@ -1,0 +1,101 @@
+{
+  "user_id": "7ZSoBdQjUv8Y",
+  "player_name": "Simon  Baird",
+  "total_points": 142.325,
+  "events_played": 4,
+  "best_finish": 5,
+  "regions": [
+    "NI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 18,
+      "max_points": 100,
+      "points": 43.333,
+      "faction": "Adepta Sororitas",
+      "team": null,
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    },
+    {
+      "event_id": "lpUy1qWvgwlx",
+      "prefix": "lpUy1qWvgwlx",
+      "event_name": "ED Single Day 40K Oct 2026",
+      "date": "2026-10-24",
+      "region": "NI",
+      "field_size": 22,
+      "rounds": 3,
+      "placing": 10,
+      "max_points": 54,
+      "points": 31.909,
+      "faction": "Adepta Sororitas",
+      "team": null,
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "counts": true
+    },
+    {
+      "event_id": "UJeD8FTdEbUF",
+      "prefix": "warpstorm_3_UJeD8FTdEbUF",
+      "event_name": "Warpstorm 3",
+      "date": "2026-10-03",
+      "region": "NI",
+      "field_size": 48,
+      "rounds": 5,
+      "placing": 42,
+      "max_points": 100,
+      "points": 14.583,
+      "faction": "Adepta Sororitas",
+      "team": null,
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 4,
+      "counts": true
+    },
+    {
+      "event_id": "1n5aSuTdt217",
+      "prefix": "1n5aSuTdt217",
+      "event_name": "ED Single Day 40K Sept 2026",
+      "date": "2026-09-27",
+      "region": "NI",
+      "field_size": 32,
+      "rounds": 3,
+      "placing": 5,
+      "max_points": 60,
+      "points": 52.5,
+      "faction": "Adepta Sororitas",
+      "team": null,
+      "forced": false,
+      "wins": 2,
+      "draws": 1,
+      "losses": 0,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Adepta Sororitas",
+      "points": 142.325,
+      "events_played": 4,
+      "games_played": 16,
+      "win_rate": 0.4688,
+      "x1_points": 1
+    }
+  ],
+  "rank": 110
+}

@@ -1,0 +1,44 @@
+{
+  "user_id": "37U6X8YVWW",
+  "player_name": "chris Thompson",
+  "total_points": 2.143,
+  "events_played": 1,
+  "best_finish": 28,
+  "regions": [
+    "NI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "1fKDXYIXB8ap",
+      "prefix": "1fKDXYIXB8ap",
+      "event_name": "ED Single Day 40K Event Series January 2026",
+      "date": "2026-01-18",
+      "region": "NI",
+      "field_size": 28,
+      "rounds": 3,
+      "placing": 28,
+      "max_points": 60,
+      "points": 2.143,
+      "faction": "World Eaters",
+      "team": null,
+      "forced": false,
+      "wins": 0,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "World Eaters",
+      "points": 2.143,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 0.0,
+      "x1_points": 0
+    }
+  ],
+  "rank": 528
+}

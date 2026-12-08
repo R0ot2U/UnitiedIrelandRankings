@@ -1,0 +1,44 @@
+{
+  "user_id": "97wVFODoOtrx",
+  "player_name": "Luis Hayes",
+  "total_points": 2.041,
+  "events_played": 1,
+  "best_finish": 97,
+  "regions": [
+    "ROI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "aMoYfY6J6Omo",
+      "prefix": "broadsword_wargaming_40k_itc_seasonal_major_ix_aMoYfY6J6Omo",
+      "event_name": "Broadsword Wargaming 40K ITC Seasonal Major IX",
+      "date": "2026-03-21",
+      "region": "ROI",
+      "field_size": 98,
+      "rounds": 5,
+      "placing": 97,
+      "max_points": 100,
+      "points": 2.041,
+      "faction": "Chaos Space Marines",
+      "team": null,
+      "forced": false,
+      "wins": 0,
+      "draws": 1,
+      "losses": 4,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Chaos Space Marines",
+      "points": 2.041,
+      "events_played": 1,
+      "games_played": 5,
+      "win_rate": 0.1,
+      "x1_points": 0
+    }
+  ],
+  "rank": 532
+}

@@ -1,0 +1,44 @@
+{
+  "user_id": "h52gembT5BDz",
+  "player_name": "Tony Hogan",
+  "total_points": 3.061,
+  "events_played": 1,
+  "best_finish": 96,
+  "regions": [
+    "ROI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "aMoYfY6J6Omo",
+      "prefix": "broadsword_wargaming_40k_itc_seasonal_major_ix_aMoYfY6J6Omo",
+      "event_name": "Broadsword Wargaming 40K ITC Seasonal Major IX",
+      "date": "2026-03-21",
+      "region": "ROI",
+      "field_size": 98,
+      "rounds": 5,
+      "placing": 96,
+      "max_points": 100,
+      "points": 3.061,
+      "faction": "Black Templars",
+      "team": null,
+      "forced": false,
+      "wins": 0,
+      "draws": 1,
+      "losses": 4,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Black Templars",
+      "points": 3.061,
+      "events_played": 1,
+      "games_played": 5,
+      "win_rate": 0.1,
+      "x1_points": 0
+    }
+  ],
+  "rank": 516
+}

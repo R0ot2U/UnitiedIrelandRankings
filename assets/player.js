@@ -1,0 +1,145 @@
+/* Player detail page. Loads data/<year>/player/<safeUid>.json.
+   Reachable via the pretty URL /player/<userId> (see 404.html) or ?uid=<userId>. */
+
+function getUid() {
+  const params = new URLSearchParams(window.location.search);
+  const q = params.get("uid");
+  if (q) return q;
+  // Fallback: pretty path /.../player/<uid>
+  const parts = location.pathname.split("/").filter(Boolean);
+  const i = parts.indexOf("player");
+  if (i !== -1 && parts.length >= i + 2) return decodeURIComponent(parts[i + 1]);
+  return null;
+}
+
+// Mirror the Python _safe_id: [^A-Za-z0-9_-] -> _
+function safeUid(uid) {
+  return String(uid).replace(/[^A-Za-z0-9_-]/g, "_");
+}
+
+const BCP_EVENT = id => `https://www.bestcoastpairings.com/event/${id}`;
+
+const regionFilter = new Set(SITE_CONFIG.regionFilter);   // from assets/site-config.js — includes every player with an event in each listed region (empty = all); no filter UI
+let rankingRows = [];
+
+// Where this player ranks among the NI player pool (same tie-break as the
+// rankings page), or null if they don't have an NI-qualifying event at all.
+function computeFilteredRank(uid) {
+  const pool = rankingRows.filter(r => regionMatches(r.regions, regionFilter, r.included_override));
+  const match = withRanks(pool).find(r => r.user_id === uid);
+  return match ? match.rank : null;
+}
+
+function updateRankDisplay(uid) {
+  const rank = computeFilteredRank(uid);
+  document.getElementById("player-rank-val").textContent = rank ?? "—";
+}
+
+// Directory containing player.html itself (works whether we're currently at
+// the real .../player.html or the rewritten pretty .../player/<uid> path).
+function siteBase() {
+  return location.pathname.replace(/\/(player\/[^/]*|player\.html)$/, "");
+}
+
+// Recomputed fresh each call against the live location.pathname, so it stays
+// correct both before and after the pretty-URL history.replaceState below.
+function backLinkHref(year) {
+  return `${siteBase()}/index.html?year=${year}`;
+}
+
+async function init() {
+  const resolved = await resolveYear();
+  const year = resolved.year;
+  const uid = getUid();
+  const content = document.getElementById("player-content");
+
+  // Preserve the season on the back link.
+  document.getElementById("back-link").href = backLinkHref(year);
+
+  if (!uid) {
+    content.innerHTML = `<div class="empty">No player specified.</div>`;
+    return;
+  }
+
+  // Fetch data FIRST — relative paths resolve against the current document URL,
+  // so we must not rewrite the address bar until after the fetches complete.
+  let p, index = {};
+  try {
+    index = await fetchJSON(`data/${year}/index.json`);
+    p = await fetchJSON(`data/${year}/player/${safeUid(uid)}.json`);
+    rankingRows = await fetchJSON(`data/${year}/rankings.json`);
+  } catch (e) {
+    content.innerHTML = `<div class="empty">Player not found in the ${year} season.</div>`;
+    return;
+  }
+
+  // Now normalise the address bar to the shareable pretty URL (cosmetic only).
+  try {
+    history.replaceState(null, "", `${siteBase()}/player/${encodeURIComponent(uid)}?year=${year}`);
+  } catch (_) {}
+
+  // The address bar just gained an extra /player/<uid> path segment — the
+  // back link must be recomputed against it, or it resolves one level short.
+  // Every other relative link on the page (header nav, footer) needs the
+  // same treatment, or clicking them 404s and gets misrouted by 404.html's
+  // /player/<uid> pattern match (e.g. events.html -> uid=events.html).
+  document.getElementById("back-link").href = backLinkHref(year);
+  rebaseLinks(siteBase(), "header a[href]");
+
+  document.title = `${p.player_name} — ${SITE_CONFIG.name}`;
+  renderFooter(index);
+  rebaseLinks(siteBase(), "footer a[href]");
+
+  const events = (p.events || []).slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+  const countedN = events.filter(e => e.counts).length;
+
+  const initialRank = computeFilteredRank(uid);
+
+  content.innerHTML = `
+    <div class="hero">
+      <div>
+        <h2>${p.player_name || uid}</h2>
+        <div class="meta">${regionsHtml(p.regions)}${p.team ? " · " + p.team : ""}</div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-box"><div class="val" id="player-rank-val">${initialRank ?? "—"}</div><div class="lbl">Rank <span style="color:var(--dim)">(NI)</span></div></div>
+        <div class="stat-box"><div class="val">${fmtPoints(p.total_points)}</div><div class="lbl">Points</div></div>
+        <div class="stat-box"><div class="val">${p.events_played || 0}</div><div class="lbl">Events</div></div>
+        <div class="stat-box"><div class="val">${p.best_finish ?? "—"}</div><div class="lbl">Best finish</div></div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">Counting Events
+        <span class="panel-note">(${events.length} played · best ${countedN} count toward total)</span></div>
+      <div class="table-wrap">
+        <table id="events-table">
+          <thead>
+            <tr>
+              <th>Date</th><th>Event</th><th>Region</th><th>Faction</th><th>Players</th>
+              <th>Rounds</th><th>Placing</th><th>Max</th><th>Points</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${events.map(ev => `
+              <tr${ev.counts ? "" : ' style="opacity:.5" title="Not one of the best results this season — does not count toward the total"'}>
+                <td style="color:var(--dim)" data-sort="${ev.date ? new Date(ev.date).getTime() : 0}">${fmtDate(ev.date)}</td>
+                <td><a class="list-link" href="${BCP_EVENT(ev.event_id)}" target="_blank" rel="noopener">${ev.event_name || ev.event_id}</a>${ev.forced ? ' <span class="badge badge-yellow">override</span>' : ""}</td>
+                <td>${regionBadge(ev.region)}</td>
+                <td>${ev.faction || "—"}</td>
+                <td>${ev.field_size ?? ""}</td>
+                <td>${ev.rounds ?? ""}</td>
+                <td>${ev.placing ?? ""}</td>
+                <td style="color:var(--dim)">${ev.max_points ?? ""}</td>
+                <td data-sort="${ev.points || 0}"><strong>${fmtPoints(ev.points)}</strong></td>
+              </tr>`).join("")}
+          </tbody>
+        </table>
+      </div>
+    </div>`;
+
+  const table = document.getElementById("events-table");
+  if (table) makeSortable(table);
+}
+
+init();

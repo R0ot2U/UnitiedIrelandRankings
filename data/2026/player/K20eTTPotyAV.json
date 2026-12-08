@@ -1,0 +1,44 @@
+{
+  "user_id": "K20eTTPotyAV",
+  "player_name": "Noel Crockett",
+  "total_points": 6.857,
+  "events_played": 1,
+  "best_finish": 13,
+  "regions": [
+    "NI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "nXJFqAguUQDp",
+      "prefix": "nXJFqAguUQDp",
+      "event_name": "The MagherWaagh!",
+      "date": "2026-06-13",
+      "region": "NI",
+      "field_size": 14,
+      "rounds": 3,
+      "placing": 13,
+      "max_points": 48,
+      "points": 6.857,
+      "faction": "Adeptus Custodes",
+      "team": null,
+      "forced": false,
+      "wins": 0,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Adeptus Custodes",
+      "points": 6.857,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 0.0,
+      "x1_points": 0
+    }
+  ],
+  "rank": 490
+}

@@ -1,0 +1,44 @@
+{
+  "user_id": "UMD5xDqzSG7s",
+  "player_name": "Rory Conniffe",
+  "total_points": 17.143,
+  "events_played": 1,
+  "best_finish": 21,
+  "regions": [
+    "NI"
+  ],
+  "team": "Exploding Dice",
+  "events": [
+    {
+      "event_id": "1fKDXYIXB8ap",
+      "prefix": "1fKDXYIXB8ap",
+      "event_name": "ED Single Day 40K Event Series January 2026",
+      "date": "2026-01-18",
+      "region": "NI",
+      "field_size": 28,
+      "rounds": 3,
+      "placing": 21,
+      "max_points": 60,
+      "points": 17.143,
+      "faction": "Space Wolves",
+      "team": "Exploding Dice",
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 1,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Space Wolves",
+      "points": 17.143,
+      "events_played": 1,
+      "games_played": 2,
+      "win_rate": 0.5,
+      "x1_points": 1
+    }
+  ],
+  "rank": 425
+}

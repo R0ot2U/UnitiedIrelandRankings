@@ -1,0 +1,44 @@
+{
+  "user_id": "SOJHvfDe5uGx",
+  "player_name": "Kieran Hogarty",
+  "total_points": 30.0,
+  "events_played": 1,
+  "best_finish": 13,
+  "regions": [
+    "NI"
+  ],
+  "team": "The Tactical Titans ",
+  "events": [
+    {
+      "event_id": "XRUv6LmE4wQW",
+      "prefix": "XRUv6LmE4wQW",
+      "event_name": "Warpgale 2",
+      "date": "2026-01-04",
+      "region": "NI",
+      "field_size": 24,
+      "rounds": 3,
+      "placing": 13,
+      "max_points": 60,
+      "points": 30.0,
+      "faction": "Dark Angels",
+      "team": "The Tactical Titans ",
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Dark Angels",
+      "points": 30.0,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 0.3333,
+      "x1_points": 0
+    }
+  ],
+  "rank": 354
+}

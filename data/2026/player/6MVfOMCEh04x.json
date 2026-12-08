@@ -1,0 +1,101 @@
+{
+  "user_id": "6MVfOMCEh04x",
+  "player_name": "Conor Teer",
+  "total_points": 151.413,
+  "events_played": 4,
+  "best_finish": 4,
+  "regions": [
+    "NI"
+  ],
+  "team": "Exploding Dice",
+  "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 27,
+      "max_points": 100,
+      "points": 13.333,
+      "faction": "World Eaters",
+      "team": "Exploding Dice",
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    },
+    {
+      "event_id": "lpUy1qWvgwlx",
+      "prefix": "lpUy1qWvgwlx",
+      "event_name": "ED Single Day 40K Oct 2026",
+      "date": "2026-10-24",
+      "region": "NI",
+      "field_size": 22,
+      "rounds": 3,
+      "placing": 22,
+      "max_points": 54,
+      "points": 2.455,
+      "faction": "World Eaters",
+      "team": "Exploding Dice",
+      "forced": false,
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    },
+    {
+      "event_id": "1n5aSuTdt217",
+      "prefix": "1n5aSuTdt217",
+      "event_name": "ED Single Day 40K Sept 2026",
+      "date": "2026-09-27",
+      "region": "NI",
+      "field_size": 32,
+      "rounds": 3,
+      "placing": 9,
+      "max_points": 60,
+      "points": 45.0,
+      "faction": "World Eaters",
+      "team": "Exploding Dice",
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "counts": true
+    },
+    {
+      "event_id": "1PpZD9LRYLI6",
+      "prefix": "exploding_dice_40k_gt_2026_1PpZD9LRYLI6",
+      "event_name": "Exploding Dice 40K GT 2026",
+      "date": "2026-08-29",
+      "region": "NI",
+      "field_size": 32,
+      "rounds": 5,
+      "placing": 4,
+      "max_points": 100,
+      "points": 90.625,
+      "faction": "World Eaters",
+      "team": "Exploding Dice",
+      "forced": false,
+      "wins": 4,
+      "draws": 0,
+      "losses": 1,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "World Eaters",
+      "points": 151.413,
+      "events_played": 4,
+      "games_played": 13,
+      "win_rate": 0.5385,
+      "x1_points": 3
+    }
+  ],
+  "rank": 103
+}

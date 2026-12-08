@@ -1,0 +1,44 @@
+{
+  "user_id": "6FzkIQg4KjpB",
+  "player_name": "donal mckearney",
+  "total_points": 1.754,
+  "events_played": 1,
+  "best_finish": 57,
+  "regions": [
+    "NI"
+  ],
+  "team": "Kill Team Grox",
+  "events": [
+    {
+      "event_id": "2K77Ck5lQLUE",
+      "prefix": "2K77Ck5lQLUE",
+      "event_name": "Frontal Assault",
+      "date": "2026-02-21",
+      "region": "NI",
+      "field_size": 57,
+      "rounds": 5,
+      "placing": 57,
+      "max_points": 100,
+      "points": 1.754,
+      "faction": "Adepta Sororitas",
+      "team": "Kill Team Grox",
+      "forced": false,
+      "wins": 0,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Adepta Sororitas",
+      "points": 1.754,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 0.0,
+      "x1_points": 0
+    }
+  ],
+  "rank": 533
+}

@@ -1,0 +1,44 @@
+{
+  "user_id": "XH1Vo0FMNS",
+  "player_name": "John O'Connor",
+  "total_points": 37.8,
+  "events_played": 1,
+  "best_finish": 7,
+  "regions": [
+    "ROI"
+  ],
+  "team": "The last chancers ",
+  "events": [
+    {
+      "event_id": "TXU9YF7aiAIq",
+      "prefix": "TXU9YF7aiAIq",
+      "event_name": "Wicklow Waaagh Presents Summahsmash",
+      "date": "2026-06-27",
+      "region": "ROI",
+      "field_size": 20,
+      "rounds": 4,
+      "placing": 7,
+      "max_points": 54,
+      "points": 37.8,
+      "faction": "Space Marines (Astartes)",
+      "team": "The last chancers ",
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Space Marines (Astartes)",
+      "points": 37.8,
+      "events_played": 1,
+      "games_played": 4,
+      "win_rate": 0.5,
+      "x1_points": 0
+    }
+  ],
+  "rank": 319
+}

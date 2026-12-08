@@ -1,0 +1,71 @@
+{
+  "user_id": "eE7hWRR9HbS8",
+  "player_name": "Darren Leckey",
+  "total_points": 42.75,
+  "events_played": 2,
+  "best_finish": 11,
+  "regions": [
+    "NI"
+  ],
+  "team": "Misfit Hobbyists",
+  "events": [
+    {
+      "event_id": "e0n7YCU8n79X",
+      "prefix": "e0n7YCU8n79X",
+      "event_name": "Ashes of the Imperium RTT",
+      "date": "2026-11-07",
+      "region": "NI",
+      "field_size": 18,
+      "rounds": 3,
+      "placing": 11,
+      "max_points": 54,
+      "points": 24.0,
+      "faction": "Orks",
+      "team": "Misfit Hobbyists",
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    },
+    {
+      "event_id": "1PpZD9LRYLI6",
+      "prefix": "exploding_dice_40k_gt_2026_1PpZD9LRYLI6",
+      "event_name": "Exploding Dice 40K GT 2026",
+      "date": "2026-08-29",
+      "region": "NI",
+      "field_size": 32,
+      "rounds": 5,
+      "placing": 27,
+      "max_points": 100,
+      "points": 18.75,
+      "faction": "Space Marines (Astartes)",
+      "team": null,
+      "forced": false,
+      "wins": 1,
+      "draws": 1,
+      "losses": 3,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Orks",
+      "points": 24.0,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 0.3333,
+      "x1_points": 0
+    },
+    {
+      "faction": "Space Marines (Astartes)",
+      "points": 18.75,
+      "events_played": 1,
+      "games_played": 5,
+      "win_rate": 0.3,
+      "x1_points": 0
+    }
+  ],
+  "rank": 299
+}

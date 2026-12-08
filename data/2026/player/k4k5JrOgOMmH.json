@@ -1,0 +1,63 @@
+{
+  "user_id": "k4k5JrOgOMmH",
+  "player_name": "Conor Feeney",
+  "total_points": 75.129,
+  "events_played": 2,
+  "best_finish": 62,
+  "regions": [
+    "ROI"
+  ],
+  "team": "Sustained Hits Sligo",
+  "events": [
+    {
+      "event_id": "ObdchVGpEPEb",
+      "prefix": "broadsword_wargaming_40k_seasonal_major_x_ObdchVGpEPEb",
+      "event_name": "Broadsword Wargaming 40K Seasonal Major X",
+      "date": "2026-11-21",
+      "region": "ROI",
+      "field_size": 99,
+      "rounds": 5,
+      "placing": 63,
+      "max_points": 100,
+      "points": 37.374,
+      "faction": "Tyranids",
+      "team": "Sustained Hits Sligo",
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    },
+    {
+      "event_id": "aMoYfY6J6Omo",
+      "prefix": "broadsword_wargaming_40k_itc_seasonal_major_ix_aMoYfY6J6Omo",
+      "event_name": "Broadsword Wargaming 40K ITC Seasonal Major IX",
+      "date": "2026-03-21",
+      "region": "ROI",
+      "field_size": 98,
+      "rounds": 5,
+      "placing": 62,
+      "max_points": 100,
+      "points": 37.755,
+      "faction": "Tyranids",
+      "team": null,
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Tyranids",
+      "points": 75.129,
+      "events_played": 2,
+      "games_played": 10,
+      "win_rate": 0.4,
+      "x1_points": 0
+    }
+  ],
+  "rank": 221
+}
