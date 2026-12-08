@@ -4730,19 +4730,11 @@
     "faction_points": [
       {
         "faction": "Aeldari",
-        "points": 100.132,
-        "events_played": 2,
-        "games_played": 8,
-        "win_rate": 0.625,
+        "points": 111.496,
+        "events_played": 3,
+        "games_played": 13,
+        "win_rate": 0.4615,
         "x1_points": 1
-      },
-      {
-        "faction": "Aeldari -",
-        "points": 11.364,
-        "events_played": 1,
-        "games_played": 5,
-        "win_rate": 0.2,
-        "x1_points": 0
       }
     ],
     "team": "Sandbox Sad Squigs",
@@ -5588,6 +5580,29 @@
   },
   {
     "rank": 192,
+    "user_id": "yZi1uhrxMfpA",
+    "player_name": "Lucas Magill",
+    "total_points": 90.0,
+    "events_played": 1,
+    "best_finish": 1,
+    "faction_points": [
+      {
+        "faction": "Aeldari",
+        "points": 90.0,
+        "events_played": 1,
+        "games_played": 11,
+        "win_rate": 0.8182,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 193,
     "user_id": "gxyK3aSJpS",
     "player_name": "Joseph Musgrave",
     "total_points": 90.0,
@@ -5610,7 +5625,7 @@
     "included_override": false
   },
   {
-    "rank": 193,
+    "rank": 194,
     "user_id": "NdqdldEMyI",
     "player_name": "Michael McConkey",
     "total_points": 89.474,
@@ -5633,7 +5648,7 @@
     "included_override": false
   },
   {
-    "rank": 194,
+    "rank": 195,
     "user_id": "Y5MXF4CL6K",
     "player_name": "Tyler McDowell",
     "total_points": 88.75,
@@ -5664,7 +5679,7 @@
     "included_override": false
   },
   {
-    "rank": 195,
+    "rank": 196,
     "user_id": "s0JVMUjgA2",
     "player_name": "Dan Ahern",
     "total_points": 88.636,
@@ -5687,7 +5702,7 @@
     "included_override": false
   },
   {
-    "rank": 196,
+    "rank": 197,
     "user_id": "vWhz15M9ghUR",
     "player_name": "Conor Fleming",
     "total_points": 88.521,
@@ -5710,7 +5725,7 @@
     "included_override": false
   },
   {
-    "rank": 197,
+    "rank": 198,
     "user_id": "cgDRExtoHKiJ",
     "player_name": "David McGillicuddy",
     "total_points": 88.357,
@@ -5733,7 +5748,7 @@
     "included_override": false
   },
   {
-    "rank": 198,
+    "rank": 199,
     "user_id": "00GRWMW2PU",
     "player_name": "Darren Treanor",
     "total_points": 87.066,
@@ -5756,7 +5771,7 @@
     "included_override": false
   },
   {
-    "rank": 199,
+    "rank": 200,
     "user_id": "tvttBJbTJq",
     "player_name": "Bryan O'brien",
     "total_points": 86.758,
@@ -5779,7 +5794,7 @@
     "included_override": false
   },
   {
-    "rank": 200,
+    "rank": 201,
     "user_id": "nU8d02YZSPh9",
     "player_name": "Dennis Kolomiyets",
     "total_points": 86.705,
@@ -5810,7 +5825,7 @@
     "included_override": false
   },
   {
-    "rank": 201,
+    "rank": 202,
     "user_id": "oMXoPH825Ige",
     "player_name": "Jamie Hughes",
     "total_points": 86.316,
@@ -5833,7 +5848,7 @@
     "included_override": false
   },
   {
-    "rank": 202,
+    "rank": 203,
     "user_id": "Lm0uYGL8ceiP",
     "player_name": "Josh Alcorn",
     "total_points": 86.111,
@@ -5856,7 +5871,30 @@
     "included_override": false
   },
   {
-    "rank": 203,
+    "rank": 204,
+    "user_id": "GrhTJgA6TnAY",
+    "player_name": "Sam Muir",
+    "total_points": 86.087,
+    "events_played": 1,
+    "best_finish": 2,
+    "faction_points": [
+      {
+        "faction": "Orks",
+        "points": 86.087,
+        "events_played": 1,
+        "games_played": 10,
+        "win_rate": 0.5,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 205,
     "user_id": "w4YVsDSDctfD",
     "player_name": "Ruaidhrí Ó Gríofa",
     "total_points": 85.0,
@@ -5879,7 +5917,7 @@
     "included_override": false
   },
   {
-    "rank": 204,
+    "rank": 206,
     "user_id": "1NNRJGCH6X",
     "player_name": "Darren McAuley",
     "total_points": 84.649,
@@ -5910,7 +5948,7 @@
     "included_override": false
   },
   {
-    "rank": 205,
+    "rank": 207,
     "user_id": "YPPYBHP56K",
     "player_name": "George Reuter",
     "total_points": 84.0,
@@ -5933,7 +5971,7 @@
     "included_override": false
   },
   {
-    "rank": 206,
+    "rank": 208,
     "user_id": "06035CDRQE",
     "player_name": "Josef Fabian",
     "total_points": 83.838,
@@ -5956,7 +5994,7 @@
     "included_override": false
   },
   {
-    "rank": 207,
+    "rank": 209,
     "user_id": "mriPPtVsk2Tt",
     "player_name": "Adam Ryan",
     "total_points": 83.24,
@@ -5987,7 +6025,7 @@
     "included_override": false
   },
   {
-    "rank": 208,
+    "rank": 210,
     "user_id": "SOzR7JoYuWYV",
     "player_name": "Philip Lyons",
     "total_points": 83.086,
@@ -6018,7 +6056,7 @@
     "included_override": false
   },
   {
-    "rank": 209,
+    "rank": 211,
     "user_id": "7V4PTBFVCC",
     "player_name": "Sean Ormonde",
     "total_points": 82.745,
@@ -6041,7 +6079,7 @@
     "included_override": false
   },
   {
-    "rank": 210,
+    "rank": 212,
     "user_id": "VCcPWZDTGM",
     "player_name": "Tristram Hills",
     "total_points": 82.174,
@@ -6072,7 +6110,30 @@
     "included_override": false
   },
   {
-    "rank": 211,
+    "rank": 213,
+    "user_id": "JMkI6JXzzsxs",
+    "player_name": "Taylor McClean",
+    "total_points": 82.174,
+    "events_played": 1,
+    "best_finish": 3,
+    "faction_points": [
+      {
+        "faction": "Imperial Knights",
+        "points": 82.174,
+        "events_played": 1,
+        "games_played": 11,
+        "win_rate": 0.3636,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 214,
     "user_id": "2NE4goM4ksu4",
     "player_name": "Leah Dawson",
     "total_points": 81.983,
@@ -6095,7 +6156,7 @@
     "included_override": false
   },
   {
-    "rank": 212,
+    "rank": 215,
     "user_id": "ioboznfyYdMW",
     "player_name": "Charlie Cull",
     "total_points": 81.944,
@@ -6118,7 +6179,7 @@
     "included_override": false
   },
   {
-    "rank": 213,
+    "rank": 216,
     "user_id": "CW1NM4DE37",
     "player_name": "Oskar Szulczynski",
     "total_points": 81.074,
@@ -6141,7 +6202,7 @@
     "included_override": false
   },
   {
-    "rank": 214,
+    "rank": 217,
     "user_id": "UU8R6QKABB",
     "player_name": "Gavin Flood",
     "total_points": 80.808,
@@ -6164,7 +6225,7 @@
     "included_override": false
   },
   {
-    "rank": 215,
+    "rank": 218,
     "user_id": "fJjnX7acGq3I",
     "player_name": "Pascal  Landshöft",
     "total_points": 80.267,
@@ -6187,7 +6248,7 @@
     "included_override": false
   },
   {
-    "rank": 216,
+    "rank": 219,
     "user_id": "DQTQ8RJG4F",
     "player_name": "Gerard Heffernan",
     "total_points": 80.264,
@@ -6218,7 +6279,7 @@
     "included_override": false
   },
   {
-    "rank": 217,
+    "rank": 220,
     "user_id": "tLedFC5wrUrK",
     "player_name": "Harry Hayles",
     "total_points": 80.105,
@@ -6241,7 +6302,7 @@
     "included_override": false
   },
   {
-    "rank": 218,
+    "rank": 221,
     "user_id": "nN8nLaS4ZRf9",
     "player_name": "Odran Downey",
     "total_points": 79.921,
@@ -6264,7 +6325,7 @@
     "included_override": false
   },
   {
-    "rank": 219,
+    "rank": 222,
     "user_id": "XDPQ7LRYMR",
     "player_name": "Wayne Francis",
     "total_points": 78.723,
@@ -6287,7 +6348,7 @@
     "included_override": false
   },
   {
-    "rank": 220,
+    "rank": 223,
     "user_id": "PE0XaHf9Hv",
     "player_name": "David Methven",
     "total_points": 78.648,
@@ -6310,7 +6371,7 @@
     "included_override": false
   },
   {
-    "rank": 221,
+    "rank": 224,
     "user_id": "7A9G852BWE",
     "player_name": "Ivan Yakovlev",
     "total_points": 78.4,
@@ -6333,7 +6394,30 @@
     "included_override": false
   },
   {
-    "rank": 222,
+    "rank": 225,
+    "user_id": "fif9pIBd7ft0",
+    "player_name": "Andrew Johnson",
+    "total_points": 78.261,
+    "events_played": 1,
+    "best_finish": 4,
+    "faction_points": [
+      {
+        "faction": "Astra Militarum",
+        "points": 78.261,
+        "events_played": 1,
+        "games_played": 11,
+        "win_rate": 0.2727,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 226,
     "user_id": "8c1YQGEFAQ",
     "player_name": "shane White",
     "total_points": 78.166,
@@ -6356,7 +6440,7 @@
     "included_override": false
   },
   {
-    "rank": 223,
+    "rank": 227,
     "user_id": "kXECReZoEN1J",
     "player_name": "Luke  Mullen",
     "total_points": 77.815,
@@ -6387,7 +6471,7 @@
     "included_override": false
   },
   {
-    "rank": 224,
+    "rank": 228,
     "user_id": "ZXSrvFbtSyt2",
     "player_name": "Mark Flood",
     "total_points": 76.768,
@@ -6410,7 +6494,7 @@
     "included_override": false
   },
   {
-    "rank": 225,
+    "rank": 229,
     "user_id": "SAYOIZUYE7",
     "player_name": "Mark Seery",
     "total_points": 76.744,
@@ -6433,7 +6517,7 @@
     "included_override": false
   },
   {
-    "rank": 226,
+    "rank": 230,
     "user_id": "MR0SWXjdcshk",
     "player_name": "Richard Totten",
     "total_points": 75.536,
@@ -6456,7 +6540,7 @@
     "included_override": false
   },
   {
-    "rank": 227,
+    "rank": 231,
     "user_id": "k4k5JrOgOMmH",
     "player_name": "Conor Feeney",
     "total_points": 75.129,
@@ -6479,7 +6563,7 @@
     "included_override": false
   },
   {
-    "rank": 228,
+    "rank": 232,
     "user_id": "AZgfDg3GSA",
     "player_name": "Richard Moore",
     "total_points": 75.0,
@@ -6502,7 +6586,30 @@
     "included_override": false
   },
   {
-    "rank": 229,
+    "rank": 233,
+    "user_id": "2NgKmBKfnK4j",
+    "player_name": "Ewan Patrick",
+    "total_points": 74.348,
+    "events_played": 1,
+    "best_finish": 5,
+    "faction_points": [
+      {
+        "faction": "T'au Empire",
+        "points": 74.348,
+        "events_played": 1,
+        "games_played": 9,
+        "win_rate": 0.3333,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 234,
     "user_id": "DKXUE8A0BC",
     "player_name": "Daniel Christie",
     "total_points": 73.18,
@@ -6533,7 +6640,7 @@
     "included_override": false
   },
   {
-    "rank": 230,
+    "rank": 235,
     "user_id": "dP7hiQJBd9",
     "player_name": "Mark Griffin",
     "total_points": 72.5,
@@ -6556,7 +6663,7 @@
     "included_override": false
   },
   {
-    "rank": 231,
+    "rank": 236,
     "user_id": "rFawcf8YjJ2Z",
     "player_name": "Jack Killeen",
     "total_points": 72.34,
@@ -6579,7 +6686,7 @@
     "included_override": false
   },
   {
-    "rank": 232,
+    "rank": 237,
     "user_id": "Xn8EHpPbJM",
     "player_name": "Matthew Leak",
     "total_points": 71.93,
@@ -6602,7 +6709,7 @@
     "included_override": false
   },
   {
-    "rank": 233,
+    "rank": 238,
     "user_id": "0sxZAXpaCs6o",
     "player_name": "Adam Alexander",
     "total_points": 71.364,
@@ -6625,7 +6732,7 @@
     "included_override": false
   },
   {
-    "rank": 234,
+    "rank": 239,
     "user_id": "3UT7Q5KQNW",
     "player_name": "duncan holmes",
     "total_points": 71.056,
@@ -6648,7 +6755,7 @@
     "included_override": false
   },
   {
-    "rank": 235,
+    "rank": 240,
     "user_id": "jvYJh19fzp",
     "player_name": "Daire O'Mahony",
     "total_points": 71.053,
@@ -6671,7 +6778,7 @@
     "included_override": false
   },
   {
-    "rank": 236,
+    "rank": 241,
     "user_id": "5RBCEX8X7D",
     "player_name": "Caitlin Carroll",
     "total_points": 70.9,
@@ -6710,7 +6817,30 @@
     "included_override": false
   },
   {
-    "rank": 237,
+    "rank": 242,
+    "user_id": "Qm136jVwcVif",
+    "player_name": "Lewis McCollough",
+    "total_points": 70.435,
+    "events_played": 1,
+    "best_finish": 6,
+    "faction_points": [
+      {
+        "faction": "Death Guard",
+        "points": 70.435,
+        "events_played": 1,
+        "games_played": 9,
+        "win_rate": 0.3333,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 243,
     "user_id": "ltVjp6jmuj",
     "player_name": "Jim O Callaghan",
     "total_points": 68.569,
@@ -6733,7 +6863,7 @@
     "included_override": false
   },
   {
-    "rank": 238,
+    "rank": 244,
     "user_id": "HCbiMjiquHn4",
     "player_name": "Tadhg  Reynolds",
     "total_points": 68.254,
@@ -6756,7 +6886,7 @@
     "included_override": false
   },
   {
-    "rank": 239,
+    "rank": 245,
     "user_id": "6BEJ3rdoVP",
     "player_name": "Alec Cornelius",
     "total_points": 68.085,
@@ -6779,7 +6909,7 @@
     "included_override": false
   },
   {
-    "rank": 240,
+    "rank": 246,
     "user_id": "piMIGiUdpb",
     "player_name": "Michael Butler",
     "total_points": 67.677,
@@ -6802,7 +6932,30 @@
     "included_override": false
   },
   {
-    "rank": 241,
+    "rank": 247,
+    "user_id": "cmFrwHuE8ZO4",
+    "player_name": "Reuben Jordan",
+    "total_points": 66.522,
+    "events_played": 1,
+    "best_finish": 7,
+    "faction_points": [
+      {
+        "faction": "Chaos Daemons",
+        "points": 66.522,
+        "events_played": 1,
+        "games_played": 9,
+        "win_rate": 0.3333,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 248,
     "user_id": "meSIOP741L9N",
     "player_name": "Brendan Prendergast",
     "total_points": 66.449,
@@ -6825,7 +6978,7 @@
     "included_override": false
   },
   {
-    "rank": 242,
+    "rank": 249,
     "user_id": "xrZsPzmD0F",
     "player_name": "Shane Flynn",
     "total_points": 66.327,
@@ -6848,7 +7001,7 @@
     "included_override": false
   },
   {
-    "rank": 243,
+    "rank": 250,
     "user_id": "XggWOeMwKl",
     "player_name": "Chris John",
     "total_points": 65.657,
@@ -6871,7 +7024,7 @@
     "included_override": false
   },
   {
-    "rank": 244,
+    "rank": 251,
     "user_id": "QVB496KJ6A",
     "player_name": "Jack Doran",
     "total_points": 65.291,
@@ -6894,7 +7047,7 @@
     "included_override": false
   },
   {
-    "rank": 245,
+    "rank": 252,
     "user_id": "0UW0FGFXQ0",
     "player_name": "Mike Lynch",
     "total_points": 64.524,
@@ -6917,7 +7070,7 @@
     "included_override": false
   },
   {
-    "rank": 246,
+    "rank": 253,
     "user_id": "NBStKDB9tx",
     "player_name": "Simon Whelan",
     "total_points": 63.857,
@@ -6948,7 +7101,7 @@
     "included_override": false
   },
   {
-    "rank": 247,
+    "rank": 254,
     "user_id": "qTXqKIxK8rjz",
     "player_name": "Jason Reed",
     "total_points": 63.287,
@@ -6972,7 +7125,30 @@
     "included_override": false
   },
   {
-    "rank": 248,
+    "rank": 255,
+    "user_id": "kCtgmvHUEd9q",
+    "player_name": "Kyle Jordan",
+    "total_points": 62.609,
+    "events_played": 1,
+    "best_finish": 8,
+    "faction_points": [
+      {
+        "faction": "Adeptus Custodes",
+        "points": 62.609,
+        "events_played": 1,
+        "games_played": 6,
+        "win_rate": 0.5,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 256,
     "user_id": "1z3cQS4VZC",
     "player_name": "Peter Dunlea",
     "total_points": 62.5,
@@ -6995,7 +7171,7 @@
     "included_override": false
   },
   {
-    "rank": 249,
+    "rank": 257,
     "user_id": "muh1Bz7PkP",
     "player_name": "Lee Brady",
     "total_points": 62.072,
@@ -7018,7 +7194,7 @@
     "included_override": false
   },
   {
-    "rank": 250,
+    "rank": 258,
     "user_id": "yXsE8HKnqfSe",
     "player_name": "Corey Kendrick",
     "total_points": 61.616,
@@ -7041,7 +7217,7 @@
     "included_override": false
   },
   {
-    "rank": 251,
+    "rank": 259,
     "user_id": "81WR64N9AE",
     "player_name": "Chris Sloane",
     "total_points": 61.404,
@@ -7064,7 +7240,7 @@
     "included_override": false
   },
   {
-    "rank": 252,
+    "rank": 260,
     "user_id": "Tt7DZyk9I17d",
     "player_name": "Mark Lennon",
     "total_points": 61.224,
@@ -7087,7 +7263,7 @@
     "included_override": false
   },
   {
-    "rank": 253,
+    "rank": 261,
     "user_id": "jS3Txv8OUGuR",
     "player_name": "Thomas Bergin",
     "total_points": 61.093,
@@ -7126,7 +7302,7 @@
     "included_override": false
   },
   {
-    "rank": 254,
+    "rank": 262,
     "user_id": "xUzXb5XXQnyH",
     "player_name": "Liam Dooley",
     "total_points": 60.967,
@@ -7149,7 +7325,7 @@
     "included_override": false
   },
   {
-    "rank": 255,
+    "rank": 263,
     "user_id": "WuV5Odj2I0fG",
     "player_name": "Sam Malone",
     "total_points": 60.946,
@@ -7180,7 +7356,7 @@
     "included_override": false
   },
   {
-    "rank": 256,
+    "rank": 264,
     "user_id": "uje43fX9CsvT",
     "player_name": "Dj peoples",
     "total_points": 60.489,
@@ -7203,7 +7379,7 @@
     "included_override": false
   },
   {
-    "rank": 257,
+    "rank": 265,
     "user_id": "b3tK4Q0EVhJz",
     "player_name": "Adam O'Sullivan",
     "total_points": 59.5,
@@ -7226,7 +7402,7 @@
     "included_override": false
   },
   {
-    "rank": 258,
+    "rank": 266,
     "user_id": "SO69Q4Dni93l",
     "player_name": "Rory Martin",
     "total_points": 59.375,
@@ -7249,7 +7425,30 @@
     "included_override": false
   },
   {
-    "rank": 259,
+    "rank": 267,
+    "user_id": "CupBWz0Ea56I",
+    "player_name": "Calum .",
+    "total_points": 58.696,
+    "events_played": 1,
+    "best_finish": 9,
+    "faction_points": [
+      {
+        "faction": "Unknown",
+        "points": 58.696,
+        "events_played": 1,
+        "games_played": 10,
+        "win_rate": 0.2,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 268,
     "user_id": "5tldY29PnZWw",
     "player_name": "Cian Fanning",
     "total_points": 58.586,
@@ -7272,7 +7471,7 @@
     "included_override": false
   },
   {
-    "rank": 260,
+    "rank": 269,
     "user_id": "BV3W2XB2VM",
     "player_name": "Chris McQuillan",
     "total_points": 57.785,
@@ -7303,7 +7502,7 @@
     "included_override": false
   },
   {
-    "rank": 261,
+    "rank": 270,
     "user_id": "eyWgnJWuibU6",
     "player_name": "Darragh Ryan-Cahill",
     "total_points": 57.724,
@@ -7326,7 +7525,7 @@
     "included_override": false
   },
   {
-    "rank": 262,
+    "rank": 271,
     "user_id": "OPkSHANo6X",
     "player_name": "Matthew Margerison",
     "total_points": 57.536,
@@ -7357,7 +7556,7 @@
     "included_override": false
   },
   {
-    "rank": 263,
+    "rank": 272,
     "user_id": "R9FKM37U2N",
     "player_name": "Cael O'Toole",
     "total_points": 57.447,
@@ -7380,7 +7579,7 @@
     "included_override": false
   },
   {
-    "rank": 264,
+    "rank": 273,
     "user_id": "TUWXVF5DGP",
     "player_name": "Cormac Kealey",
     "total_points": 56.566,
@@ -7403,7 +7602,7 @@
     "included_override": false
   },
   {
-    "rank": 265,
+    "rank": 274,
     "user_id": "P2VP76LUN6",
     "player_name": "Corey Molloy",
     "total_points": 56.316,
@@ -7426,7 +7625,7 @@
     "included_override": false
   },
   {
-    "rank": 266,
+    "rank": 275,
     "user_id": "oTlkI4jmP2wQ",
     "player_name": "Jamie Kavanagh",
     "total_points": 55.814,
@@ -7449,7 +7648,7 @@
     "included_override": false
   },
   {
-    "rank": 267,
+    "rank": 276,
     "user_id": "PiantYVZhr8o",
     "player_name": "Jordan  McCormac",
     "total_points": 55.556,
@@ -7472,7 +7671,7 @@
     "included_override": false
   },
   {
-    "rank": 268,
+    "rank": 277,
     "user_id": "bEALvooammaU",
     "player_name": "Luke Mullen",
     "total_points": 55.319,
@@ -7495,7 +7694,30 @@
     "included_override": false
   },
   {
-    "rank": 269,
+    "rank": 278,
+    "user_id": "fRXaVXllwu2L",
+    "player_name": "Craig Jordan",
+    "total_points": 54.783,
+    "events_played": 1,
+    "best_finish": 10,
+    "faction_points": [
+      {
+        "faction": "Chaos Daemons",
+        "points": 54.783,
+        "events_played": 1,
+        "games_played": 9,
+        "win_rate": 0.2222,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 279,
     "user_id": "BXbnSYmDT1",
     "player_name": "Barry Kavanagh",
     "total_points": 54.211,
@@ -7518,7 +7740,7 @@
     "included_override": false
   },
   {
-    "rank": 270,
+    "rank": 280,
     "user_id": "unVDmGK2Dw",
     "player_name": "David McCarthy",
     "total_points": 54.0,
@@ -7541,7 +7763,7 @@
     "included_override": false
   },
   {
-    "rank": 270,
+    "rank": 280,
     "user_id": "QXRPLAR09L",
     "player_name": "James McConnell",
     "total_points": 54.0,
@@ -7564,7 +7786,7 @@
     "included_override": false
   },
   {
-    "rank": 270,
+    "rank": 280,
     "user_id": "VpANp5LTol",
     "player_name": "Max Small",
     "total_points": 54.0,
@@ -7587,7 +7809,7 @@
     "included_override": false
   },
   {
-    "rank": 273,
+    "rank": 283,
     "user_id": "SBORVG0bkBDP",
     "player_name": "John Kerr",
     "total_points": 53.838,
@@ -7618,7 +7840,7 @@
     "included_override": false
   },
   {
-    "rank": 274,
+    "rank": 284,
     "user_id": "fyRjr6pF93Mm",
     "player_name": "Conor Duffy",
     "total_points": 53.488,
@@ -7641,7 +7863,7 @@
     "included_override": false
   },
   {
-    "rank": 275,
+    "rank": 285,
     "user_id": "EGY8X77LY5",
     "player_name": "Kai Delgadillo",
     "total_points": 53.191,
@@ -7664,7 +7886,7 @@
     "included_override": false
   },
   {
-    "rank": 276,
+    "rank": 286,
     "user_id": "4YTU6ARC9F",
     "player_name": "Sean Mehrbrodt",
     "total_points": 53.123,
@@ -7687,7 +7909,7 @@
     "included_override": false
   },
   {
-    "rank": 277,
+    "rank": 287,
     "user_id": "xfub046LWM",
     "player_name": "Dave Glennon",
     "total_points": 52.5,
@@ -7710,7 +7932,7 @@
     "included_override": false
   },
   {
-    "rank": 278,
+    "rank": 288,
     "user_id": "hGMUH3lhTsTw",
     "player_name": "Seán Kinsella",
     "total_points": 51.3,
@@ -7733,7 +7955,7 @@
     "included_override": false
   },
   {
-    "rank": 279,
+    "rank": 289,
     "user_id": "F1ycQ8HYzSpE",
     "player_name": "Jake Hyland",
     "total_points": 50.873,
@@ -7756,7 +7978,30 @@
     "included_override": false
   },
   {
-    "rank": 280,
+    "rank": 290,
+    "user_id": "XNaJUCSk4A7p",
+    "player_name": "Cael Dewar",
+    "total_points": 50.87,
+    "events_played": 1,
+    "best_finish": 11,
+    "faction_points": [
+      {
+        "faction": "T'au Empire",
+        "points": 50.87,
+        "events_played": 1,
+        "games_played": 10,
+        "win_rate": 0.2,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 291,
     "user_id": "CIcyR6mvJy",
     "player_name": "Colm Murphy",
     "total_points": 50.0,
@@ -7779,7 +8024,7 @@
     "included_override": false
   },
   {
-    "rank": 281,
+    "rank": 292,
     "user_id": "dcSJiUqITkT5",
     "player_name": "Abe Mills",
     "total_points": 50.0,
@@ -7802,7 +8047,7 @@
     "included_override": false
   },
   {
-    "rank": 282,
+    "rank": 293,
     "user_id": "CG74VRCGKK",
     "player_name": "Russell Banks",
     "total_points": 49.7,
@@ -7833,7 +8078,7 @@
     "included_override": false
   },
   {
-    "rank": 283,
+    "rank": 294,
     "user_id": "BJ3TMX419B",
     "player_name": "Donal Phillips",
     "total_points": 49.114,
@@ -7856,7 +8101,7 @@
     "included_override": false
   },
   {
-    "rank": 284,
+    "rank": 295,
     "user_id": "DUBQ5ELTDB",
     "player_name": "Ruben Lagar",
     "total_points": 49.091,
@@ -7879,7 +8124,7 @@
     "included_override": false
   },
   {
-    "rank": 285,
+    "rank": 296,
     "user_id": "BAGA4JVRJT",
     "player_name": "Joshua Denny",
     "total_points": 48.837,
@@ -7902,7 +8147,7 @@
     "included_override": false
   },
   {
-    "rank": 286,
+    "rank": 297,
     "user_id": "VAwqAxi5EpOC",
     "player_name": "Diarmuid Dunne Lyons",
     "total_points": 48.723,
@@ -7925,7 +8170,7 @@
     "included_override": false
   },
   {
-    "rank": 287,
+    "rank": 298,
     "user_id": "J57UYH9QTD",
     "player_name": "Mark Stanley",
     "total_points": 48.6,
@@ -7948,7 +8193,7 @@
     "included_override": false
   },
   {
-    "rank": 288,
+    "rank": 299,
     "user_id": "gHEHWXRRaHp9",
     "player_name": "Max O'flynn",
     "total_points": 47.5,
@@ -7971,7 +8216,7 @@
     "included_override": false
   },
   {
-    "rank": 289,
+    "rank": 300,
     "user_id": "zFFwChcovU",
     "player_name": "Arran Quigley",
     "total_points": 47.04,
@@ -7994,7 +8239,30 @@
     "included_override": false
   },
   {
-    "rank": 290,
+    "rank": 301,
+    "user_id": "FyiebM5SzhAe",
+    "player_name": "Chris Montgomery",
+    "total_points": 46.957,
+    "events_played": 1,
+    "best_finish": 12,
+    "faction_points": [
+      {
+        "faction": "Emperor's Children",
+        "points": 46.957,
+        "events_played": 1,
+        "games_played": 9,
+        "win_rate": 0.1111,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 302,
     "user_id": "YT8F4C79NQ",
     "player_name": "Eneko O'Carroll",
     "total_points": 46.809,
@@ -8017,7 +8285,7 @@
     "included_override": false
   },
   {
-    "rank": 291,
+    "rank": 303,
     "user_id": "KPrfFGz1Otfz",
     "player_name": "Conor Hawkins",
     "total_points": 46.712,
@@ -8048,7 +8316,7 @@
     "included_override": false
   },
   {
-    "rank": 292,
+    "rank": 304,
     "user_id": "xDEdA6GlFg",
     "player_name": "Vinny Kooper",
     "total_points": 45.9,
@@ -8071,7 +8339,7 @@
     "included_override": false
   },
   {
-    "rank": 293,
+    "rank": 305,
     "user_id": "iUptywWQH6O1",
     "player_name": "Thomas Burke",
     "total_points": 45.9,
@@ -8094,7 +8362,7 @@
     "included_override": false
   },
   {
-    "rank": 294,
+    "rank": 306,
     "user_id": "W0qM4OAvFj",
     "player_name": "Simon Morley",
     "total_points": 45.614,
@@ -8117,7 +8385,7 @@
     "included_override": false
   },
   {
-    "rank": 295,
+    "rank": 307,
     "user_id": "yKrfjb4HmA",
     "player_name": "Stephen Black",
     "total_points": 45.443,
@@ -8140,7 +8408,7 @@
     "included_override": false
   },
   {
-    "rank": 296,
+    "rank": 308,
     "user_id": "7uqFOC7mQF1l",
     "player_name": "Dylan Ralph",
     "total_points": 44.491,
@@ -8163,7 +8431,7 @@
     "included_override": false
   },
   {
-    "rank": 297,
+    "rank": 309,
     "user_id": "Q4s5Zp6EWM4P",
     "player_name": "Harley Wilkinson-Idokogi",
     "total_points": 44.444,
@@ -8186,7 +8454,7 @@
     "included_override": false
   },
   {
-    "rank": 298,
+    "rank": 310,
     "user_id": "Bta0zX4vad",
     "player_name": "Robby Wright",
     "total_points": 44.182,
@@ -8209,7 +8477,7 @@
     "included_override": false
   },
   {
-    "rank": 299,
+    "rank": 311,
     "user_id": "FXYCY6JXHM",
     "player_name": "David Hannon",
     "total_points": 43.434,
@@ -8232,7 +8500,7 @@
     "included_override": false
   },
   {
-    "rank": 300,
+    "rank": 312,
     "user_id": "9ULJN6J0VB",
     "player_name": "Emmet Curran",
     "total_points": 43.333,
@@ -8264,7 +8532,7 @@
     "included_override": false
   },
   {
-    "rank": 301,
+    "rank": 313,
     "user_id": "qFAve5pcIH",
     "player_name": "Chris Rainey",
     "total_points": 43.2,
@@ -8287,7 +8555,7 @@
     "included_override": false
   },
   {
-    "rank": 301,
+    "rank": 313,
     "user_id": "mDn5mB5LkIFj",
     "player_name": "Eoghan Hendrick",
     "total_points": 43.2,
@@ -8310,7 +8578,30 @@
     "included_override": false
   },
   {
-    "rank": 303,
+    "rank": 315,
+    "user_id": "IHa0FXd4K9yX",
+    "player_name": "Cillian .",
+    "total_points": 43.043,
+    "events_played": 1,
+    "best_finish": 13,
+    "faction_points": [
+      {
+        "faction": "Unknown",
+        "points": 43.043,
+        "events_played": 1,
+        "games_played": 11,
+        "win_rate": 0.0909,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 316,
     "user_id": "UVGRK8U8V6",
     "player_name": "Richard Glennon",
     "total_points": 42.955,
@@ -8341,7 +8632,7 @@
     "included_override": false
   },
   {
-    "rank": 304,
+    "rank": 317,
     "user_id": "608XJj9N6W3p",
     "player_name": "Dara McGrath",
     "total_points": 42.857,
@@ -8364,7 +8655,7 @@
     "included_override": false
   },
   {
-    "rank": 305,
+    "rank": 318,
     "user_id": "eE7hWRR9HbS8",
     "player_name": "Darren Leckey",
     "total_points": 42.75,
@@ -8395,7 +8686,7 @@
     "included_override": false
   },
   {
-    "rank": 306,
+    "rank": 319,
     "user_id": "u2Inev6T4CaT",
     "player_name": "sean Lyons",
     "total_points": 42.661,
@@ -8418,7 +8709,7 @@
     "included_override": false
   },
   {
-    "rank": 307,
+    "rank": 320,
     "user_id": "ulOj4MXK2jP1",
     "player_name": "Adam Drake",
     "total_points": 42.5,
@@ -8441,7 +8732,7 @@
     "included_override": false
   },
   {
-    "rank": 307,
+    "rank": 320,
     "user_id": "arscJHel0wb7",
     "player_name": "Robert Jordan",
     "total_points": 42.5,
@@ -8464,7 +8755,7 @@
     "included_override": false
   },
   {
-    "rank": 309,
+    "rank": 322,
     "user_id": "bFp27RmwRV",
     "player_name": "Eoin Vin O'Brien",
     "total_points": 42.5,
@@ -8487,7 +8778,7 @@
     "included_override": false
   },
   {
-    "rank": 310,
+    "rank": 323,
     "user_id": "J00E4K6PWD",
     "player_name": "David Hughes",
     "total_points": 42.4,
@@ -8526,7 +8817,7 @@
     "included_override": false
   },
   {
-    "rank": 311,
+    "rank": 324,
     "user_id": "5PVEYMpK1QB3",
     "player_name": "Paul O’Donoghue",
     "total_points": 42.0,
@@ -8549,7 +8840,7 @@
     "included_override": false
   },
   {
-    "rank": 312,
+    "rank": 325,
     "user_id": "SC2f3cK9QT",
     "player_name": "Sergejs Vikainis",
     "total_points": 41.727,
@@ -8572,7 +8863,7 @@
     "included_override": false
   },
   {
-    "rank": 313,
+    "rank": 326,
     "user_id": "bTeS4yvTQCyh",
     "player_name": "Eoghan Galligan",
     "total_points": 41.625,
@@ -8603,7 +8894,7 @@
     "included_override": false
   },
   {
-    "rank": 314,
+    "rank": 327,
     "user_id": "ZFDss8F4WBmV",
     "player_name": "Donnacha O Donoghue",
     "total_points": 41.31,
@@ -8626,7 +8917,7 @@
     "included_override": false
   },
   {
-    "rank": 315,
+    "rank": 328,
     "user_id": "1VXNsW0BL9ma",
     "player_name": "Aubrey Spence",
     "total_points": 41.211,
@@ -8649,7 +8940,7 @@
     "included_override": false
   },
   {
-    "rank": 316,
+    "rank": 329,
     "user_id": "71k7ZzUXzciY",
     "player_name": "Mark Tanner",
     "total_points": 40.685,
@@ -8672,7 +8963,7 @@
     "included_override": false
   },
   {
-    "rank": 317,
+    "rank": 330,
     "user_id": "VH2z1K5pJ7",
     "player_name": "Andrew Franklin",
     "total_points": 40.426,
@@ -8695,7 +8986,7 @@
     "included_override": false
   },
   {
-    "rank": 318,
+    "rank": 331,
     "user_id": "kExmHEIEE0Fb",
     "player_name": "Rory Barret",
     "total_points": 40.0,
@@ -8718,7 +9009,7 @@
     "included_override": false
   },
   {
-    "rank": 319,
+    "rank": 332,
     "user_id": "uFmY0E6l2w2y",
     "player_name": "James Todd",
     "total_points": 39.273,
@@ -8741,7 +9032,7 @@
     "included_override": false
   },
   {
-    "rank": 320,
+    "rank": 333,
     "user_id": "eRxIlI8CLT",
     "player_name": "Francis Mahon",
     "total_points": 39.231,
@@ -8764,7 +9055,30 @@
     "included_override": false
   },
   {
-    "rank": 321,
+    "rank": 334,
+    "user_id": "uJNlFUlFlFbE",
+    "player_name": "Richard James",
+    "total_points": 39.13,
+    "events_played": 1,
+    "best_finish": 14,
+    "faction_points": [
+      {
+        "faction": "Grey Knights",
+        "points": 39.13,
+        "events_played": 1,
+        "games_played": 10,
+        "win_rate": 0.1,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 335,
     "user_id": "kN4wllti6ag9",
     "player_name": "Matt Anderson",
     "total_points": 39.0,
@@ -8787,7 +9101,7 @@
     "included_override": false
   },
   {
-    "rank": 322,
+    "rank": 336,
     "user_id": "HXA2BP37U5",
     "player_name": "Robbert Groeneveld",
     "total_points": 38.781,
@@ -8818,7 +9132,7 @@
     "included_override": false
   },
   {
-    "rank": 323,
+    "rank": 337,
     "user_id": "NcTe7aLYX7",
     "player_name": "mikey creed",
     "total_points": 38.438,
@@ -8849,7 +9163,7 @@
     "included_override": false
   },
   {
-    "rank": 324,
+    "rank": 338,
     "user_id": "U5uCkodRHT",
     "player_name": "Mark O Sullivan",
     "total_points": 38.095,
@@ -8872,7 +9186,7 @@
     "included_override": false
   },
   {
-    "rank": 325,
+    "rank": 339,
     "user_id": "XH1Vo0FMNS",
     "player_name": "John O'Connor",
     "total_points": 37.8,
@@ -8895,7 +9209,7 @@
     "included_override": false
   },
   {
-    "rank": 325,
+    "rank": 339,
     "user_id": "TNA1U8PDHL",
     "player_name": "Thomas Møller Jeppesen",
     "total_points": 37.8,
@@ -8918,7 +9232,7 @@
     "included_override": false
   },
   {
-    "rank": 327,
+    "rank": 341,
     "user_id": "WZzmP4zorQm0",
     "player_name": "Luke Flynn",
     "total_points": 37.5,
@@ -8941,7 +9255,7 @@
     "included_override": false
   },
   {
-    "rank": 328,
+    "rank": 342,
     "user_id": "oZx4qtn5Ja7M",
     "player_name": "Erik Nielsen",
     "total_points": 37.411,
@@ -8964,7 +9278,7 @@
     "included_override": false
   },
   {
-    "rank": 329,
+    "rank": 343,
     "user_id": "4n01D52OdOmx",
     "player_name": "Peter Kendrick",
     "total_points": 36.818,
@@ -8987,7 +9301,7 @@
     "included_override": false
   },
   {
-    "rank": 330,
+    "rank": 344,
     "user_id": "cfslXIDYpw",
     "player_name": "Matthew Coleman",
     "total_points": 36.735,
@@ -9010,7 +9324,7 @@
     "included_override": false
   },
   {
-    "rank": 331,
+    "rank": 345,
     "user_id": "IEsJ4jTfPM",
     "player_name": "David Sloan",
     "total_points": 36.197,
@@ -9034,7 +9348,7 @@
     "included_override": false
   },
   {
-    "rank": 332,
+    "rank": 346,
     "user_id": "KQL4BEN3DC",
     "player_name": "Christopher Cave",
     "total_points": 36.0,
@@ -9057,7 +9371,7 @@
     "included_override": false
   },
   {
-    "rank": 333,
+    "rank": 347,
     "user_id": "BanTFAXHftRL",
     "player_name": "Lee Taylor",
     "total_points": 36.0,
@@ -9080,7 +9394,7 @@
     "included_override": false
   },
   {
-    "rank": 334,
+    "rank": 348,
     "user_id": "FZPhVGlEXEDi",
     "player_name": "Lucas  Jeanniot",
     "total_points": 36.0,
@@ -9103,7 +9417,7 @@
     "included_override": false
   },
   {
-    "rank": 335,
+    "rank": 349,
     "user_id": "YTfbtY1IUwgy",
     "player_name": "Gareth Stewart",
     "total_points": 35.354,
@@ -9126,7 +9440,30 @@
     "included_override": false
   },
   {
-    "rank": 336,
+    "rank": 350,
+    "user_id": "Oaeov3DT2WoE",
+    "player_name": "Madoc Greenwood",
+    "total_points": 35.217,
+    "events_played": 1,
+    "best_finish": 15,
+    "faction_points": [
+      {
+        "faction": "Necrons",
+        "points": 35.217,
+        "events_played": 1,
+        "games_played": 8,
+        "win_rate": 0.125,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 351,
     "user_id": "74F59V3NNN",
     "player_name": "Kyle O'Shea",
     "total_points": 35.18,
@@ -9149,7 +9486,7 @@
     "included_override": false
   },
   {
-    "rank": 337,
+    "rank": 352,
     "user_id": "nOew7YqAAwx9",
     "player_name": "Adam Fennessy",
     "total_points": 35.1,
@@ -9172,7 +9509,7 @@
     "included_override": false
   },
   {
-    "rank": 337,
+    "rank": 352,
     "user_id": "KYA9PL1FWT",
     "player_name": "Alex Cargnel",
     "total_points": 35.1,
@@ -9195,7 +9532,7 @@
     "included_override": false
   },
   {
-    "rank": 339,
+    "rank": 354,
     "user_id": "RRRahQikVziG",
     "player_name": "Daniel Malone",
     "total_points": 34.694,
@@ -9218,7 +9555,7 @@
     "included_override": false
   },
   {
-    "rank": 340,
+    "rank": 355,
     "user_id": "i6RSun9ibKSO",
     "player_name": "Ross Cowan",
     "total_points": 34.364,
@@ -9241,7 +9578,7 @@
     "included_override": false
   },
   {
-    "rank": 341,
+    "rank": 356,
     "user_id": "QGALD0T9FF",
     "player_name": "Cormac Lane",
     "total_points": 34.043,
@@ -9264,7 +9601,7 @@
     "included_override": false
   },
   {
-    "rank": 342,
+    "rank": 357,
     "user_id": "99tqzYgdwzwd",
     "player_name": "Lilith Cunningham",
     "total_points": 33.477,
@@ -9287,7 +9624,7 @@
     "included_override": false
   },
   {
-    "rank": 343,
+    "rank": 358,
     "user_id": "8XvGDfrymUEq",
     "player_name": "Ryan Daly",
     "total_points": 33.333,
@@ -9310,7 +9647,7 @@
     "included_override": false
   },
   {
-    "rank": 344,
+    "rank": 359,
     "user_id": "tfxi9nzYp5Qs",
     "player_name": "Craig Broughton",
     "total_points": 33.333,
@@ -9333,7 +9670,7 @@
     "included_override": false
   },
   {
-    "rank": 345,
+    "rank": 360,
     "user_id": "8tBOXo4bM1",
     "player_name": "Chris Winsryg",
     "total_points": 33.0,
@@ -9356,7 +9693,7 @@
     "included_override": false
   },
   {
-    "rank": 345,
+    "rank": 360,
     "user_id": "4K213dGS9qPV",
     "player_name": "Greg Campbell",
     "total_points": 33.0,
@@ -9379,7 +9716,7 @@
     "included_override": false
   },
   {
-    "rank": 347,
+    "rank": 362,
     "user_id": "0G1YFKUYNQ",
     "player_name": "Culann Smith",
     "total_points": 32.684,
@@ -9402,7 +9739,7 @@
     "included_override": false
   },
   {
-    "rank": 348,
+    "rank": 363,
     "user_id": "jWRgcCPIbEJv",
     "player_name": "Jason Norris",
     "total_points": 32.5,
@@ -9425,7 +9762,7 @@
     "included_override": false
   },
   {
-    "rank": 349,
+    "rank": 364,
     "user_id": "T40LInbCmd4u",
     "player_name": "Dean Mooney",
     "total_points": 32.4,
@@ -9448,7 +9785,7 @@
     "included_override": false
   },
   {
-    "rank": 349,
+    "rank": 364,
     "user_id": "aLSSS5Ons0Hb",
     "player_name": "Seána Power",
     "total_points": 32.4,
@@ -9471,7 +9808,7 @@
     "included_override": false
   },
   {
-    "rank": 351,
+    "rank": 366,
     "user_id": "957847A7JP",
     "player_name": "Aaron Hynes",
     "total_points": 32.308,
@@ -9494,7 +9831,7 @@
     "included_override": false
   },
   {
-    "rank": 352,
+    "rank": 367,
     "user_id": "LQuFXrqIRZvB",
     "player_name": "Tiernan Coulter",
     "total_points": 31.909,
@@ -9517,7 +9854,7 @@
     "included_override": false
   },
   {
-    "rank": 353,
+    "rank": 368,
     "user_id": "kXwWO1dAgr",
     "player_name": "Jarlath Moloney",
     "total_points": 31.633,
@@ -9540,7 +9877,7 @@
     "included_override": false
   },
   {
-    "rank": 354,
+    "rank": 369,
     "user_id": "K3E7BYPD0F",
     "player_name": "Paul Hanlon",
     "total_points": 31.615,
@@ -9571,7 +9908,30 @@
     "included_override": false
   },
   {
-    "rank": 355,
+    "rank": 370,
+    "user_id": "hQUyWKTEjlWT",
+    "player_name": "Lewis Burgess",
+    "total_points": 31.304,
+    "events_played": 1,
+    "best_finish": 16,
+    "faction_points": [
+      {
+        "faction": "Chaos Space Marines",
+        "points": 31.304,
+        "events_played": 1,
+        "games_played": 9,
+        "win_rate": 0.1111,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 371,
     "user_id": "nXi632w5jgf0",
     "player_name": "Cameron Bates",
     "total_points": 31.25,
@@ -9594,7 +9954,7 @@
     "included_override": false
   },
   {
-    "rank": 356,
+    "rank": 372,
     "user_id": "DkCaHn9GOCFI",
     "player_name": "Gregory Devenney",
     "total_points": 31.0,
@@ -9617,7 +9977,7 @@
     "included_override": false
   },
   {
-    "rank": 357,
+    "rank": 373,
     "user_id": "NQiDtpIbelmB",
     "player_name": "Andrew Lomax",
     "total_points": 31.0,
@@ -9640,7 +10000,7 @@
     "included_override": false
   },
   {
-    "rank": 358,
+    "rank": 374,
     "user_id": "mMGAXScGCpSe",
     "player_name": "Nicolò  Ballista",
     "total_points": 30.857,
@@ -9663,7 +10023,7 @@
     "included_override": false
   },
   {
-    "rank": 359,
+    "rank": 375,
     "user_id": "dmjKVEos0i",
     "player_name": "Alex Mullan",
     "total_points": 30.233,
@@ -9686,7 +10046,7 @@
     "included_override": false
   },
   {
-    "rank": 360,
+    "rank": 376,
     "user_id": "Mh5on94xQ0Qt",
     "player_name": "Evan Winterlich",
     "total_points": 30.0,
@@ -9709,7 +10069,7 @@
     "included_override": false
   },
   {
-    "rank": 360,
+    "rank": 376,
     "user_id": "SOJHvfDe5uGx",
     "player_name": "Kieran Hogarty",
     "total_points": 30.0,
@@ -9732,7 +10092,7 @@
     "included_override": false
   },
   {
-    "rank": 362,
+    "rank": 378,
     "user_id": "k3Ie1iIlz7",
     "player_name": "David Mc Hugh",
     "total_points": 29.787,
@@ -9755,7 +10115,7 @@
     "included_override": false
   },
   {
-    "rank": 363,
+    "rank": 379,
     "user_id": "duEG6TAJdffM",
     "player_name": "Martin Gallagher",
     "total_points": 29.7,
@@ -9778,7 +10138,7 @@
     "included_override": false
   },
   {
-    "rank": 364,
+    "rank": 380,
     "user_id": "BV15FH17UL",
     "player_name": "Conor McGrann",
     "total_points": 28.793,
@@ -9801,7 +10161,7 @@
     "included_override": false
   },
   {
-    "rank": 365,
+    "rank": 381,
     "user_id": "D5KHQJ23VP",
     "player_name": "Luke Maloney",
     "total_points": 28.286,
@@ -9824,7 +10184,7 @@
     "included_override": false
   },
   {
-    "rank": 366,
+    "rank": 382,
     "user_id": "L8tZKlja6Rbe",
     "player_name": "Joe Chadwick",
     "total_points": 28.283,
@@ -9847,7 +10207,7 @@
     "included_override": false
   },
   {
-    "rank": 367,
+    "rank": 383,
     "user_id": "ZWfDuRUTBymi",
     "player_name": "Derek Dagg",
     "total_points": 28.125,
@@ -9870,7 +10230,7 @@
     "included_override": false
   },
   {
-    "rank": 368,
+    "rank": 384,
     "user_id": "JV8UzGvLfk",
     "player_name": "niall mulready",
     "total_points": 27.972,
@@ -9893,7 +10253,7 @@
     "included_override": false
   },
   {
-    "rank": 369,
+    "rank": 385,
     "user_id": "mPM3W5b5bHJZ",
     "player_name": "David Slattery",
     "total_points": 27.937,
@@ -9916,7 +10276,7 @@
     "included_override": false
   },
   {
-    "rank": 370,
+    "rank": 386,
     "user_id": "oiAjrjWyq19O",
     "player_name": "Jp Abellana",
     "total_points": 27.907,
@@ -9939,7 +10299,7 @@
     "included_override": false
   },
   {
-    "rank": 371,
+    "rank": 387,
     "user_id": "GJV91RQWBE",
     "player_name": "David Carroll",
     "total_points": 27.692,
@@ -9962,7 +10322,7 @@
     "included_override": false
   },
   {
-    "rank": 372,
+    "rank": 388,
     "user_id": "LdQMENmIQn",
     "player_name": "Eoghan O'Connor",
     "total_points": 27.551,
@@ -9985,7 +10345,7 @@
     "included_override": false
   },
   {
-    "rank": 373,
+    "rank": 389,
     "user_id": "B1FW7jc1eJcU",
     "player_name": "Dylan Aherne",
     "total_points": 27.5,
@@ -10008,7 +10368,7 @@
     "included_override": false
   },
   {
-    "rank": 373,
+    "rank": 389,
     "user_id": "YY2BE1CUWH",
     "player_name": "Stephen Malcolmson",
     "total_points": 27.5,
@@ -10031,7 +10391,7 @@
     "included_override": false
   },
   {
-    "rank": 375,
+    "rank": 391,
     "user_id": "fPS2lmiavovj",
     "player_name": "Steve Woolley",
     "total_points": 27.429,
@@ -10054,7 +10414,30 @@
     "included_override": false
   },
   {
-    "rank": 376,
+    "rank": 392,
+    "user_id": "J0pwwZWBnqHC",
+    "player_name": "Fionn Higgins",
+    "total_points": 27.391,
+    "events_played": 1,
+    "best_finish": 17,
+    "faction_points": [
+      {
+        "faction": "Unknown",
+        "points": 27.391,
+        "events_played": 1,
+        "games_played": 8,
+        "win_rate": 0.125,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 393,
     "user_id": "1B4PN85RD5",
     "player_name": "Paul Donaghy",
     "total_points": 27.0,
@@ -10077,7 +10460,7 @@
     "included_override": false
   },
   {
-    "rank": 377,
+    "rank": 394,
     "user_id": "2ZmFlpFRGDEZ",
     "player_name": "Dean Johnston",
     "total_points": 27.0,
@@ -10100,7 +10483,7 @@
     "included_override": false
   },
   {
-    "rank": 377,
+    "rank": 394,
     "user_id": "dBaBrkDFIg",
     "player_name": "James Conlon McKenna",
     "total_points": 27.0,
@@ -10123,7 +10506,7 @@
     "included_override": false
   },
   {
-    "rank": 379,
+    "rank": 396,
     "user_id": "wd9pz7Ypk8SB",
     "player_name": "Chris Wilkinson",
     "total_points": 27.0,
@@ -10146,7 +10529,7 @@
     "included_override": false
   },
   {
-    "rank": 380,
+    "rank": 397,
     "user_id": "OjrcDcoCfyna",
     "player_name": "Krystian Gabzdyl",
     "total_points": 26.263,
@@ -10169,7 +10552,7 @@
     "included_override": false
   },
   {
-    "rank": 381,
+    "rank": 398,
     "user_id": "Y7G5xfaYX2lb",
     "player_name": "Craig Byrne",
     "total_points": 25.715,
@@ -10192,7 +10575,7 @@
     "included_override": false
   },
   {
-    "rank": 382,
+    "rank": 399,
     "user_id": "1QGLMLXUM6",
     "player_name": "Joe Cullinan",
     "total_points": 25.714,
@@ -10215,7 +10598,7 @@
     "included_override": false
   },
   {
-    "rank": 383,
+    "rank": 400,
     "user_id": "9UtAW1RCkEBh",
     "player_name": "Jonathan Wilson",
     "total_points": 25.714,
@@ -10238,7 +10621,7 @@
     "included_override": false
   },
   {
-    "rank": 384,
+    "rank": 401,
     "user_id": "MoVZ1Tt3aB",
     "player_name": "Mark Moloney",
     "total_points": 25.581,
@@ -10261,7 +10644,7 @@
     "included_override": false
   },
   {
-    "rank": 385,
+    "rank": 402,
     "user_id": "4aTT2hFJOfZB",
     "player_name": "Peter Herbert",
     "total_points": 25.579,
@@ -10284,7 +10667,7 @@
     "included_override": false
   },
   {
-    "rank": 386,
+    "rank": 403,
     "user_id": "GSrrvVtaMiJL",
     "player_name": "Liam van der Spek",
     "total_points": 25.532,
@@ -10307,7 +10690,7 @@
     "included_override": false
   },
   {
-    "rank": 387,
+    "rank": 404,
     "user_id": "MOdxUuxXYO17",
     "player_name": "Ultan O'Neil",
     "total_points": 25.064,
@@ -10330,7 +10713,7 @@
     "included_override": false
   },
   {
-    "rank": 388,
+    "rank": 405,
     "user_id": "vO49gGfHyQyq",
     "player_name": "Ross Langford",
     "total_points": 25.0,
@@ -10353,7 +10736,7 @@
     "included_override": false
   },
   {
-    "rank": 389,
+    "rank": 406,
     "user_id": "9yKNk9WfoW52",
     "player_name": "rory hodgkiss",
     "total_points": 25.0,
@@ -10376,7 +10759,7 @@
     "included_override": false
   },
   {
-    "rank": 390,
+    "rank": 407,
     "user_id": "nmP4NDxKce4s",
     "player_name": "Stephen Moore",
     "total_points": 24.545,
@@ -10399,7 +10782,7 @@
     "included_override": false
   },
   {
-    "rank": 391,
+    "rank": 408,
     "user_id": "jZO67F9Z0tCa",
     "player_name": "Adam Thornton",
     "total_points": 24.3,
@@ -10422,7 +10805,7 @@
     "included_override": false
   },
   {
-    "rank": 392,
+    "rank": 409,
     "user_id": "Zg00ao7SAGCk",
     "player_name": "Garrett Whyte",
     "total_points": 24.0,
@@ -10445,7 +10828,7 @@
     "included_override": false
   },
   {
-    "rank": 393,
+    "rank": 410,
     "user_id": "T2R86LYHP5",
     "player_name": "Jonathan Shaw",
     "total_points": 23.571,
@@ -10468,7 +10851,30 @@
     "included_override": false
   },
   {
-    "rank": 394,
+    "rank": 411,
+    "user_id": "gLB5NIK3O8eF",
+    "player_name": "Diarmuid Owens",
+    "total_points": 23.478,
+    "events_played": 1,
+    "best_finish": 18,
+    "faction_points": [
+      {
+        "faction": "Unknown",
+        "points": 23.478,
+        "events_played": 1,
+        "games_played": 10,
+        "win_rate": 0.0,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 412,
     "user_id": "9RwtGjl4OxVQ",
     "player_name": "David Ryan",
     "total_points": 23.449,
@@ -10491,7 +10897,7 @@
     "included_override": false
   },
   {
-    "rank": 395,
+    "rank": 413,
     "user_id": "0gujuew6vp8e",
     "player_name": "Artem Eremin",
     "total_points": 23.404,
@@ -10514,7 +10920,7 @@
     "included_override": false
   },
   {
-    "rank": 396,
+    "rank": 414,
     "user_id": "eVKvbUVd5dBF",
     "player_name": "Andrew Gavin",
     "total_points": 23.143,
@@ -10537,7 +10943,7 @@
     "included_override": false
   },
   {
-    "rank": 397,
+    "rank": 415,
     "user_id": "U25VYYK259",
     "player_name": "Jamil Siddiqi",
     "total_points": 22.5,
@@ -10560,7 +10966,7 @@
     "included_override": false
   },
   {
-    "rank": 398,
+    "rank": 416,
     "user_id": "VRH7HTR8H5",
     "player_name": "Ross Kinsella",
     "total_points": 22.449,
@@ -10583,7 +10989,7 @@
     "included_override": false
   },
   {
-    "rank": 399,
+    "rank": 417,
     "user_id": "DATJAAFD4G",
     "player_name": "Cameron Black",
     "total_points": 22.091,
@@ -10606,7 +11012,7 @@
     "included_override": false
   },
   {
-    "rank": 400,
+    "rank": 418,
     "user_id": "cAVT8rDRCL",
     "player_name": "Jamie Devlin",
     "total_points": 21.212,
@@ -10629,7 +11035,7 @@
     "included_override": false
   },
   {
-    "rank": 401,
+    "rank": 419,
     "user_id": "eyDxd2FGYLdB",
     "player_name": "Zak Burton",
     "total_points": 21.111,
@@ -10652,7 +11058,7 @@
     "included_override": false
   },
   {
-    "rank": 402,
+    "rank": 420,
     "user_id": "BD5GPV18NR",
     "player_name": "MATTHEW MURRAY",
     "total_points": 21.053,
@@ -10675,7 +11081,7 @@
     "included_override": false
   },
   {
-    "rank": 403,
+    "rank": 421,
     "user_id": "aJunCxr7xK0M",
     "player_name": "James Butler",
     "total_points": 21.0,
@@ -10698,7 +11104,7 @@
     "included_override": false
   },
   {
-    "rank": 404,
+    "rank": 422,
     "user_id": "FXN0DPN6H5",
     "player_name": "Stephen Roantree",
     "total_points": 20.93,
@@ -10721,7 +11127,7 @@
     "included_override": false
   },
   {
-    "rank": 405,
+    "rank": 423,
     "user_id": "LR55F1GULD",
     "player_name": "Jaimee Lee Swan Ducote",
     "total_points": 20.769,
@@ -10744,7 +11150,7 @@
     "included_override": false
   },
   {
-    "rank": 406,
+    "rank": 424,
     "user_id": "7HC98TLY5K",
     "player_name": "Bayli Carr",
     "total_points": 20.762,
@@ -10775,7 +11181,7 @@
     "included_override": false
   },
   {
-    "rank": 407,
+    "rank": 425,
     "user_id": "0vfPs5Eax5cD",
     "player_name": "Kris  Taylor",
     "total_points": 20.635,
@@ -10798,7 +11204,7 @@
     "included_override": false
   },
   {
-    "rank": 408,
+    "rank": 426,
     "user_id": "jkBluFV7NX8L",
     "player_name": "Sam Muir",
     "total_points": 20.625,
@@ -10821,7 +11227,7 @@
     "included_override": false
   },
   {
-    "rank": 409,
+    "rank": 427,
     "user_id": "R8GIUkxtPo",
     "player_name": "Francisco Dolhabaratz Bevans",
     "total_points": 20.202,
@@ -10844,7 +11250,7 @@
     "included_override": false
   },
   {
-    "rank": 410,
+    "rank": 428,
     "user_id": "pIm8xsAgPG",
     "player_name": "Tiago Sousa",
     "total_points": 20.0,
@@ -10867,7 +11273,7 @@
     "included_override": false
   },
   {
-    "rank": 411,
+    "rank": 429,
     "user_id": "wWJ6Up6BDp8N",
     "player_name": "Liam O’Keeffe",
     "total_points": 19.895,
@@ -10890,7 +11296,7 @@
     "included_override": false
   },
   {
-    "rank": 412,
+    "rank": 430,
     "user_id": "rqouKHSlz9Fv",
     "player_name": "Jason McCullough",
     "total_points": 19.636,
@@ -10913,7 +11319,7 @@
     "included_override": false
   },
   {
-    "rank": 412,
+    "rank": 430,
     "user_id": "IbMcS4GqJo0q",
     "player_name": "Ryan Giffen",
     "total_points": 19.636,
@@ -10936,7 +11342,30 @@
     "included_override": false
   },
   {
-    "rank": 414,
+    "rank": 432,
+    "user_id": "RLypea5A15w8",
+    "player_name": "Kieran .",
+    "total_points": 19.565,
+    "events_played": 1,
+    "best_finish": 19,
+    "faction_points": [
+      {
+        "faction": "Space Marines (Astartes)",
+        "points": 19.565,
+        "events_played": 1,
+        "games_played": 9,
+        "win_rate": 0.0,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 433,
     "user_id": "8XE39F0WLD",
     "player_name": "Ryan Barnes",
     "total_points": 19.298,
@@ -10959,7 +11388,7 @@
     "included_override": false
   },
   {
-    "rank": 415,
+    "rank": 434,
     "user_id": "575YUB8TDK",
     "player_name": "Cinnamon Sandman",
     "total_points": 19.286,
@@ -10982,7 +11411,7 @@
     "included_override": false
   },
   {
-    "rank": 416,
+    "rank": 435,
     "user_id": "8JC2T73Y7E",
     "player_name": "Amir Bijedic",
     "total_points": 19.149,
@@ -11005,7 +11434,7 @@
     "included_override": false
   },
   {
-    "rank": 417,
+    "rank": 436,
     "user_id": "Bxjii9Fn1ubQ",
     "player_name": "Cameron Wallace",
     "total_points": 18.9,
@@ -11028,7 +11457,7 @@
     "included_override": false
   },
   {
-    "rank": 417,
+    "rank": 436,
     "user_id": "08XJ2QMXNR",
     "player_name": "Colin Murray",
     "total_points": 18.9,
@@ -11051,7 +11480,7 @@
     "included_override": false
   },
   {
-    "rank": 417,
+    "rank": 436,
     "user_id": "bWmDUBX9hOSt",
     "player_name": "Conor McClean",
     "total_points": 18.9,
@@ -11074,7 +11503,7 @@
     "included_override": false
   },
   {
-    "rank": 417,
+    "rank": 436,
     "user_id": "sLqcdgf0yx3I",
     "player_name": "Joady Fogarty",
     "total_points": 18.9,
@@ -11097,7 +11526,7 @@
     "included_override": false
   },
   {
-    "rank": 421,
+    "rank": 440,
     "user_id": "M884JRWQD4",
     "player_name": "Andy Dunn",
     "total_points": 18.75,
@@ -11120,7 +11549,7 @@
     "included_override": false
   },
   {
-    "rank": 422,
+    "rank": 441,
     "user_id": "gjPAz2Ne2e",
     "player_name": "Jonathan Cassidy",
     "total_points": 18.537,
@@ -11151,7 +11580,7 @@
     "included_override": false
   },
   {
-    "rank": 423,
+    "rank": 442,
     "user_id": "QC28XFY8Q8",
     "player_name": "Gareth Keys",
     "total_points": 18.462,
@@ -11174,7 +11603,7 @@
     "included_override": false
   },
   {
-    "rank": 424,
+    "rank": 443,
     "user_id": "84VYV5FQ3K",
     "player_name": "Ferdia Bridgeman",
     "total_points": 18.421,
@@ -11197,7 +11626,7 @@
     "included_override": false
   },
   {
-    "rank": 425,
+    "rank": 444,
     "user_id": "5uDq96m72S50",
     "player_name": "Sean Kennedy",
     "total_points": 18.367,
@@ -11220,7 +11649,7 @@
     "included_override": false
   },
   {
-    "rank": 426,
+    "rank": 445,
     "user_id": "IzI9J7e0dZZi",
     "player_name": "Jarlath  QUINN",
     "total_points": 18.182,
@@ -11243,7 +11672,7 @@
     "included_override": false
   },
   {
-    "rank": 427,
+    "rank": 446,
     "user_id": "Z0C41F7TW9yq",
     "player_name": "Craig McConville",
     "total_points": 18.0,
@@ -11266,7 +11695,7 @@
     "included_override": false
   },
   {
-    "rank": 428,
+    "rank": 447,
     "user_id": "70V60532QH",
     "player_name": "Dave O Brien",
     "total_points": 17.806,
@@ -11289,7 +11718,7 @@
     "included_override": false
   },
   {
-    "rank": 429,
+    "rank": 448,
     "user_id": "hHRhoVpnMIod",
     "player_name": "Adam McVicker",
     "total_points": 17.182,
@@ -11312,7 +11741,7 @@
     "included_override": false
   },
   {
-    "rank": 429,
+    "rank": 448,
     "user_id": "nE5Rwd0yWtQ4",
     "player_name": "Mali Phipps",
     "total_points": 17.182,
@@ -11335,7 +11764,7 @@
     "included_override": false
   },
   {
-    "rank": 431,
+    "rank": 450,
     "user_id": "UMD5xDqzSG7s",
     "player_name": "Rory Conniffe",
     "total_points": 17.143,
@@ -11358,7 +11787,7 @@
     "included_override": false
   },
   {
-    "rank": 432,
+    "rank": 451,
     "user_id": "nVxVAfY0rQ",
     "player_name": "Alan Condren",
     "total_points": 17.021,
@@ -11381,7 +11810,7 @@
     "included_override": false
   },
   {
-    "rank": 433,
+    "rank": 452,
     "user_id": "RxjSP9cwaOrh",
     "player_name": "Vall Syrene",
     "total_points": 16.667,
@@ -11404,7 +11833,7 @@
     "included_override": false
   },
   {
-    "rank": 434,
+    "rank": 453,
     "user_id": "tCh2vNkZLPef",
     "player_name": "David Holohan",
     "total_points": 16.2,
@@ -11427,7 +11856,7 @@
     "included_override": false
   },
   {
-    "rank": 435,
+    "rank": 454,
     "user_id": "M5XY9CEJKJ",
     "player_name": "Jack Quigley",
     "total_points": 16.162,
@@ -11450,7 +11879,7 @@
     "included_override": false
   },
   {
-    "rank": 436,
+    "rank": 455,
     "user_id": "B0E07EE0AV",
     "player_name": "Rob O'Driscoll",
     "total_points": 15.789,
@@ -11473,7 +11902,30 @@
     "included_override": false
   },
   {
-    "rank": 437,
+    "rank": 456,
+    "user_id": "HTRVZRh1Kbgk",
+    "player_name": "Oisin Diffin",
+    "total_points": 15.652,
+    "events_played": 1,
+    "best_finish": 20,
+    "faction_points": [
+      {
+        "faction": "Leagues of Votann",
+        "points": 15.652,
+        "events_played": 1,
+        "games_played": 8,
+        "win_rate": 0.0,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 457,
     "user_id": "OuWGb6sopBMB",
     "player_name": "Ciarán  Conlan",
     "total_points": 15.429,
@@ -11496,7 +11948,7 @@
     "included_override": false
   },
   {
-    "rank": 438,
+    "rank": 458,
     "user_id": "f41ghLPxGMjz",
     "player_name": "Ryan Killeen",
     "total_points": 15.161,
@@ -11527,7 +11979,7 @@
     "included_override": false
   },
   {
-    "rank": 439,
+    "rank": 459,
     "user_id": "ADNRPUGMG8",
     "player_name": "Simon McGuinness",
     "total_points": 15.152,
@@ -11550,7 +12002,7 @@
     "included_override": false
   },
   {
-    "rank": 440,
+    "rank": 460,
     "user_id": "mhqDjOThGtq0",
     "player_name": "Dave Madden",
     "total_points": 15.0,
@@ -11573,7 +12025,7 @@
     "included_override": false
   },
   {
-    "rank": 441,
+    "rank": 461,
     "user_id": "zWcvHSDZCYqs",
     "player_name": "Chris Murphy",
     "total_points": 15.0,
@@ -11596,7 +12048,7 @@
     "included_override": false
   },
   {
-    "rank": 441,
+    "rank": 461,
     "user_id": "Vo3GtnaA2Nma",
     "player_name": "Jackie Donnelly",
     "total_points": 15.0,
@@ -11619,7 +12071,7 @@
     "included_override": false
   },
   {
-    "rank": 443,
+    "rank": 463,
     "user_id": "soffgGlDC4S3",
     "player_name": "David McComiskey",
     "total_points": 15.0,
@@ -11642,7 +12094,7 @@
     "included_override": false
   },
   {
-    "rank": 444,
+    "rank": 464,
     "user_id": "5EHP7KUY5P",
     "player_name": "Daniel Lane",
     "total_points": 14.894,
@@ -11665,7 +12117,7 @@
     "included_override": false
   },
   {
-    "rank": 445,
+    "rank": 465,
     "user_id": "9m3eAfamJYhi",
     "player_name": "Ryan Van Niekerk",
     "total_points": 14.286,
@@ -11688,7 +12140,7 @@
     "included_override": false
   },
   {
-    "rank": 446,
+    "rank": 466,
     "user_id": "9bembw67vaT5",
     "player_name": "Gordy Moran",
     "total_points": 14.286,
@@ -11711,7 +12163,7 @@
     "included_override": false
   },
   {
-    "rank": 447,
+    "rank": 467,
     "user_id": "sKnTOo0iBlsJ",
     "player_name": "Gerard Connor",
     "total_points": 14.224,
@@ -11742,7 +12194,7 @@
     "included_override": false
   },
   {
-    "rank": 448,
+    "rank": 468,
     "user_id": "snW2xTBLq0sa",
     "player_name": "Eoin McDaid",
     "total_points": 13.956,
@@ -11766,7 +12218,7 @@
     "included_override": false
   },
   {
-    "rank": 449,
+    "rank": 469,
     "user_id": "ulx6N3DZfYSo",
     "player_name": "Robert Johnson",
     "total_points": 13.953,
@@ -11789,7 +12241,7 @@
     "included_override": false
   },
   {
-    "rank": 450,
+    "rank": 470,
     "user_id": "zxxBMypT4V04",
     "player_name": "Kieran Sweeney",
     "total_points": 13.714,
@@ -11812,7 +12264,7 @@
     "included_override": false
   },
   {
-    "rank": 451,
+    "rank": 471,
     "user_id": "U36PCvzD4fW1",
     "player_name": "Callum Dunbar",
     "total_points": 13.5,
@@ -11835,7 +12287,7 @@
     "included_override": false
   },
   {
-    "rank": 451,
+    "rank": 471,
     "user_id": "MRK45F9PK1",
     "player_name": "Calvin Benbow",
     "total_points": 13.5,
@@ -11858,7 +12310,7 @@
     "included_override": false
   },
   {
-    "rank": 451,
+    "rank": 471,
     "user_id": "o8onSbX0uLKA",
     "player_name": "Malcolm Sutherland",
     "total_points": 13.5,
@@ -11881,7 +12333,7 @@
     "included_override": false
   },
   {
-    "rank": 454,
+    "rank": 474,
     "user_id": "HJenDfOlzD",
     "player_name": "Colm Faughnan",
     "total_points": 13.265,
@@ -11904,7 +12356,7 @@
     "included_override": false
   },
   {
-    "rank": 455,
+    "rank": 475,
     "user_id": "Nk86e6SjHy",
     "player_name": "James Maher",
     "total_points": 12.857,
@@ -11927,7 +12379,7 @@
     "included_override": false
   },
   {
-    "rank": 456,
+    "rank": 476,
     "user_id": "XPRIPjehPPXh",
     "player_name": "Phil Warke",
     "total_points": 12.857,
@@ -11950,7 +12402,7 @@
     "included_override": false
   },
   {
-    "rank": 457,
+    "rank": 477,
     "user_id": "noE7lxb8Lt6H",
     "player_name": "odhran omearain",
     "total_points": 12.698,
@@ -11973,7 +12425,7 @@
     "included_override": false
   },
   {
-    "rank": 458,
+    "rank": 478,
     "user_id": "qFGH2TiLyOZE",
     "player_name": "Michal Zur",
     "total_points": 12.5,
@@ -11996,7 +12448,7 @@
     "included_override": false
   },
   {
-    "rank": 459,
+    "rank": 479,
     "user_id": "K36QXtu7p4yU",
     "player_name": "Charlie Black",
     "total_points": 12.5,
@@ -12019,7 +12471,7 @@
     "included_override": false
   },
   {
-    "rank": 460,
+    "rank": 480,
     "user_id": "e5xu6nFAyltQ",
     "player_name": "Donall MULHERN",
     "total_points": 12.273,
@@ -12042,7 +12494,7 @@
     "included_override": false
   },
   {
-    "rank": 460,
+    "rank": 480,
     "user_id": "O1bCqmIXHu",
     "player_name": "Michael Brough",
     "total_points": 12.273,
@@ -12065,7 +12517,7 @@
     "included_override": false
   },
   {
-    "rank": 462,
+    "rank": 482,
     "user_id": "DeQWWvqh18I9",
     "player_name": "Aaron Lynn",
     "total_points": 12.121,
@@ -12088,7 +12540,7 @@
     "included_override": false
   },
   {
-    "rank": 463,
+    "rank": 483,
     "user_id": "KtH3CNo1R6Z2",
     "player_name": "Ruth Hazlett",
     "total_points": 12.0,
@@ -12111,7 +12563,7 @@
     "included_override": false
   },
   {
-    "rank": 464,
+    "rank": 484,
     "user_id": "vazFeLnT8m7D",
     "player_name": "Gary Sheehy",
     "total_points": 11.739,
@@ -12134,7 +12586,30 @@
     "included_override": false
   },
   {
-    "rank": 465,
+    "rank": 485,
+    "user_id": "9TGlHdFMh90C",
+    "player_name": "Ian McClean",
+    "total_points": 11.739,
+    "events_played": 1,
+    "best_finish": 21,
+    "faction_points": [
+      {
+        "faction": "Unknown",
+        "points": 11.739,
+        "events_played": 1,
+        "games_played": 10,
+        "win_rate": 0.0,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 486,
     "user_id": "kshxa5JNu4Tp",
     "player_name": "Kimberly O'Neill",
     "total_points": 11.111,
@@ -12157,7 +12632,7 @@
     "included_override": false
   },
   {
-    "rank": 466,
+    "rank": 487,
     "user_id": "Q8AH35rsDK6R",
     "player_name": "Liam B",
     "total_points": 10.8,
@@ -12180,7 +12655,7 @@
     "included_override": false
   },
   {
-    "rank": 466,
+    "rank": 487,
     "user_id": "8oiNiFw2o4PU",
     "player_name": "LUKE GAFFNEY",
     "total_points": 10.8,
@@ -12203,7 +12678,7 @@
     "included_override": false
   },
   {
-    "rank": 468,
+    "rank": 489,
     "user_id": "eTipTbYxlyJK",
     "player_name": "Shane O’Connor",
     "total_points": 10.638,
@@ -12226,7 +12701,7 @@
     "included_override": false
   },
   {
-    "rank": 469,
+    "rank": 490,
     "user_id": "55VU4YNTPP",
     "player_name": "Glenn Henry",
     "total_points": 10.286,
@@ -12249,7 +12724,7 @@
     "included_override": false
   },
   {
-    "rank": 470,
+    "rank": 491,
     "user_id": "SERSrsYTmym3",
     "player_name": "Antoni Bryla",
     "total_points": 10.286,
@@ -12272,7 +12747,7 @@
     "included_override": false
   },
   {
-    "rank": 471,
+    "rank": 492,
     "user_id": "OnN187unaBpq",
     "player_name": "Guillaume Rossi",
     "total_points": 10.101,
@@ -12295,7 +12770,7 @@
     "included_override": false
   },
   {
-    "rank": 472,
+    "rank": 493,
     "user_id": "chiNiXBnDItZ",
     "player_name": "Jason  Martin",
     "total_points": 10.0,
@@ -12318,7 +12793,7 @@
     "included_override": false
   },
   {
-    "rank": 473,
+    "rank": 494,
     "user_id": "27C1VVE1WN",
     "player_name": "Neale Rooney",
     "total_points": 10.0,
@@ -12341,7 +12816,7 @@
     "included_override": false
   },
   {
-    "rank": 474,
+    "rank": 495,
     "user_id": "pTt6RXYTEmrH",
     "player_name": "Bea Thirlwell",
     "total_points": 9.818,
@@ -12364,7 +12839,7 @@
     "included_override": false
   },
   {
-    "rank": 474,
+    "rank": 495,
     "user_id": "u7MpzeTJmjrN",
     "player_name": "Elran Tristan",
     "total_points": 9.818,
@@ -12387,7 +12862,7 @@
     "included_override": false
   },
   {
-    "rank": 476,
+    "rank": 497,
     "user_id": "8GM4PQEHEA",
     "player_name": "Martin Laughlin",
     "total_points": 9.375,
@@ -12410,7 +12885,7 @@
     "included_override": false
   },
   {
-    "rank": 477,
+    "rank": 498,
     "user_id": "3QK7T542RH",
     "player_name": "Eoghan Campion",
     "total_points": 9.231,
@@ -12433,7 +12908,7 @@
     "included_override": false
   },
   {
-    "rank": 478,
+    "rank": 499,
     "user_id": "Xfb1Z8bCDa",
     "player_name": "Fred Holding",
     "total_points": 9.184,
@@ -12456,7 +12931,7 @@
     "included_override": false
   },
   {
-    "rank": 479,
+    "rank": 500,
     "user_id": "VlRXOw4YBPoF",
     "player_name": "Olan McCarthy",
     "total_points": 9.0,
@@ -12479,7 +12954,7 @@
     "included_override": false
   },
   {
-    "rank": 479,
+    "rank": 500,
     "user_id": "QeqxUNXyBIHD",
     "player_name": "Ross Corby",
     "total_points": 9.0,
@@ -12502,7 +12977,7 @@
     "included_override": false
   },
   {
-    "rank": 481,
+    "rank": 502,
     "user_id": "bLVcZf7F05",
     "player_name": "Anthony Walsh",
     "total_points": 8.1,
@@ -12525,7 +13000,7 @@
     "included_override": false
   },
   {
-    "rank": 481,
+    "rank": 502,
     "user_id": "oIDe52LVGQea",
     "player_name": "Caeden Myburgh",
     "total_points": 8.1,
@@ -12548,7 +13023,7 @@
     "included_override": false
   },
   {
-    "rank": 481,
+    "rank": 502,
     "user_id": "osI3KvOFlE",
     "player_name": "Dan Kelly",
     "total_points": 8.1,
@@ -12571,7 +13046,7 @@
     "included_override": false
   },
   {
-    "rank": 481,
+    "rank": 502,
     "user_id": "GPP0UFWAHF",
     "player_name": "Danny O'Shea",
     "total_points": 8.1,
@@ -12594,7 +13069,7 @@
     "included_override": false
   },
   {
-    "rank": 481,
+    "rank": 502,
     "user_id": "90T2AWTTBN",
     "player_name": "Stephen Clarkin",
     "total_points": 8.1,
@@ -12617,7 +13092,7 @@
     "included_override": false
   },
   {
-    "rank": 486,
+    "rank": 507,
     "user_id": "WZxTDINlSmiN",
     "player_name": "Jack Mooney",
     "total_points": 8.081,
@@ -12640,7 +13115,7 @@
     "included_override": false
   },
   {
-    "rank": 487,
+    "rank": 508,
     "user_id": "wn6vf1WBWOdu",
     "player_name": "Michael Stanton",
     "total_points": 7.895,
@@ -12663,7 +13138,30 @@
     "included_override": false
   },
   {
-    "rank": 488,
+    "rank": 509,
+    "user_id": "4LwwKoOXCCoT",
+    "player_name": "Louis .",
+    "total_points": 7.826,
+    "events_played": 1,
+    "best_finish": 22,
+    "faction_points": [
+      {
+        "faction": "T'au Empire",
+        "points": 7.826,
+        "events_played": 1,
+        "games_played": 11,
+        "win_rate": 0.0,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 510,
     "user_id": "j4ZkTA5SRnb3",
     "player_name": "James Bowman",
     "total_points": 7.714,
@@ -12686,7 +13184,7 @@
     "included_override": false
   },
   {
-    "rank": 489,
+    "rank": 511,
     "user_id": "npoimDTuYCQC",
     "player_name": "Martin Campbell",
     "total_points": 7.676,
@@ -12717,7 +13215,7 @@
     "included_override": false
   },
   {
-    "rank": 490,
+    "rank": 512,
     "user_id": "P0NRo9avBIpT",
     "player_name": "Patrick Brouder",
     "total_points": 7.5,
@@ -12740,7 +13238,7 @@
     "included_override": false
   },
   {
-    "rank": 491,
+    "rank": 513,
     "user_id": "uPG8n11JUkJ0",
     "player_name": "Oisin Mulhern",
     "total_points": 7.364,
@@ -12763,7 +13261,7 @@
     "included_override": false
   },
   {
-    "rank": 491,
+    "rank": 513,
     "user_id": "OiIcRV95KtSe",
     "player_name": "ross attley",
     "total_points": 7.364,
@@ -12786,7 +13284,7 @@
     "included_override": false
   },
   {
-    "rank": 493,
+    "rank": 515,
     "user_id": "knZHcw1XhBIW",
     "player_name": "Conor Masterson",
     "total_points": 7.143,
@@ -12809,7 +13307,7 @@
     "included_override": false
   },
   {
-    "rank": 494,
+    "rank": 516,
     "user_id": "3xU8XJkNphiM",
     "player_name": "Andy Hart",
     "total_points": 7.071,
@@ -12832,7 +13330,7 @@
     "included_override": false
   },
   {
-    "rank": 495,
+    "rank": 517,
     "user_id": "4oUEB83LIc",
     "player_name": "Oliver Webbley",
     "total_points": 6.923,
@@ -12855,7 +13353,7 @@
     "included_override": false
   },
   {
-    "rank": 496,
+    "rank": 518,
     "user_id": "K20eTTPotyAV",
     "player_name": "Noel Crockett",
     "total_points": 6.857,
@@ -12878,7 +13376,7 @@
     "included_override": false
   },
   {
-    "rank": 497,
+    "rank": 519,
     "user_id": "mqEeIYaWd8k8",
     "player_name": "Stephen Rosling",
     "total_points": 6.667,
@@ -12901,7 +13399,7 @@
     "included_override": false
   },
   {
-    "rank": 498,
+    "rank": 520,
     "user_id": "D8AhFLOZyWZk",
     "player_name": "Adam Yore",
     "total_points": 6.587,
@@ -12932,7 +13430,7 @@
     "included_override": false
   },
   {
-    "rank": 499,
+    "rank": 521,
     "user_id": "4T19EC303T",
     "player_name": "John Le Jeune",
     "total_points": 6.383,
@@ -12955,7 +13453,7 @@
     "included_override": false
   },
   {
-    "rank": 500,
+    "rank": 522,
     "user_id": "NQT9V1B375",
     "player_name": "Peter Bond",
     "total_points": 6.161,
@@ -12978,7 +13476,7 @@
     "included_override": false
   },
   {
-    "rank": 501,
+    "rank": 523,
     "user_id": "3kSSykNNLYmW",
     "player_name": "Rory Hyland",
     "total_points": 6.122,
@@ -13001,7 +13499,7 @@
     "included_override": false
   },
   {
-    "rank": 502,
+    "rank": 524,
     "user_id": "e03kLYyjoL9s",
     "player_name": "Declan Mac Niocaill",
     "total_points": 6.0,
@@ -13024,7 +13522,7 @@
     "included_override": false
   },
   {
-    "rank": 503,
+    "rank": 525,
     "user_id": "TWKEJTEVFP",
     "player_name": "Conor Patton",
     "total_points": 5.808,
@@ -13047,7 +13545,7 @@
     "included_override": false
   },
   {
-    "rank": 504,
+    "rank": 526,
     "user_id": "UHmBnNNRiZR2",
     "player_name": "Dillon Reid",
     "total_points": 5.4,
@@ -13070,7 +13568,7 @@
     "included_override": false
   },
   {
-    "rank": 504,
+    "rank": 526,
     "user_id": "RGHQJojMVqLq",
     "player_name": "Graham Farrelly",
     "total_points": 5.4,
@@ -13093,7 +13591,7 @@
     "included_override": false
   },
   {
-    "rank": 504,
+    "rank": 526,
     "user_id": "GPGH8JCLWW",
     "player_name": "james commins",
     "total_points": 5.4,
@@ -13116,7 +13614,7 @@
     "included_override": false
   },
   {
-    "rank": 504,
+    "rank": 526,
     "user_id": "4TE3fYy0VFcM",
     "player_name": "Jeffrey Flood",
     "total_points": 5.4,
@@ -13139,7 +13637,7 @@
     "included_override": false
   },
   {
-    "rank": 508,
+    "rank": 530,
     "user_id": "FPVETDWKR4",
     "player_name": "Matt Yarnold",
     "total_points": 5.263,
@@ -13162,7 +13660,7 @@
     "included_override": false
   },
   {
-    "rank": 509,
+    "rank": 531,
     "user_id": "rXFoyWInLJnj",
     "player_name": "Patrick O Leary",
     "total_points": 5.143,
@@ -13185,7 +13683,7 @@
     "included_override": false
   },
   {
-    "rank": 510,
+    "rank": 532,
     "user_id": "N0gV2qFBdK6s",
     "player_name": "Dean Kavanagh",
     "total_points": 5.0,
@@ -13208,7 +13706,7 @@
     "included_override": false
   },
   {
-    "rank": 510,
+    "rank": 532,
     "user_id": "QwlK6TJjKa82",
     "player_name": "Patrick Alexander",
     "total_points": 5.0,
@@ -13231,7 +13729,7 @@
     "included_override": false
   },
   {
-    "rank": 512,
+    "rank": 534,
     "user_id": "SH9c4oRsvlqi",
     "player_name": "Adam Buxton",
     "total_points": 4.909,
@@ -13254,7 +13752,7 @@
     "included_override": false
   },
   {
-    "rank": 512,
+    "rank": 534,
     "user_id": "S6XUAMuQ0RHd",
     "player_name": "Pearce Carty heffernan",
     "total_points": 4.909,
@@ -13277,7 +13775,7 @@
     "included_override": false
   },
   {
-    "rank": 512,
+    "rank": 534,
     "user_id": "NETytq0Q6LtS",
     "player_name": "Sam Johnston-Hicks",
     "total_points": 4.909,
@@ -13300,7 +13798,7 @@
     "included_override": false
   },
   {
-    "rank": 515,
+    "rank": 537,
     "user_id": "Nr0HCZ45tBG9",
     "player_name": "Christopher McCahill",
     "total_points": 4.651,
@@ -13323,7 +13821,7 @@
     "included_override": false
   },
   {
-    "rank": 516,
+    "rank": 538,
     "user_id": "RVU4UWM1H2",
     "player_name": "Sean Keeling",
     "total_points": 4.255,
@@ -13346,7 +13844,7 @@
     "included_override": false
   },
   {
-    "rank": 517,
+    "rank": 539,
     "user_id": "eR3kg4emv1d5",
     "player_name": "Conal Dixon",
     "total_points": 4.082,
@@ -13369,7 +13867,7 @@
     "included_override": false
   },
   {
-    "rank": 518,
+    "rank": 540,
     "user_id": "kUf2POEaaB",
     "player_name": "Matthew Hart",
     "total_points": 4.04,
@@ -13392,7 +13890,30 @@
     "included_override": false
   },
   {
-    "rank": 519,
+    "rank": 541,
+    "user_id": "8EkDM5ElPdzo",
+    "player_name": "Alex McClean",
+    "total_points": 3.913,
+    "events_played": 1,
+    "best_finish": 23,
+    "faction_points": [
+      {
+        "faction": "Unknown",
+        "points": 3.913,
+        "events_played": 1,
+        "games_played": 8,
+        "win_rate": 0.0,
+        "x1_points": 0
+      }
+    ],
+    "team": null,
+    "regions": [
+      "NI"
+    ],
+    "included_override": false
+  },
+  {
+    "rank": 542,
     "user_id": "K2a6qOZfnEaO",
     "player_name": "Alex Thompson",
     "total_points": 3.429,
@@ -13415,7 +13936,7 @@
     "included_override": false
   },
   {
-    "rank": 520,
+    "rank": 543,
     "user_id": "9HBN4ACPNX",
     "player_name": "Kristopher Knight",
     "total_points": 3.125,
@@ -13438,7 +13959,7 @@
     "included_override": false
   },
   {
-    "rank": 520,
+    "rank": 543,
     "user_id": "141FBA5K9U",
     "player_name": "Michael Gamble",
     "total_points": 3.125,
@@ -13461,7 +13982,7 @@
     "included_override": false
   },
   {
-    "rank": 522,
+    "rank": 545,
     "user_id": "h52gembT5BDz",
     "player_name": "Tony Hogan",
     "total_points": 3.061,
@@ -13484,7 +14005,7 @@
     "included_override": false
   },
   {
-    "rank": 523,
+    "rank": 546,
     "user_id": "8EN0MTUD9Q",
     "player_name": "Jonathan Miller",
     "total_points": 3.0,
@@ -13507,7 +14028,7 @@
     "included_override": false
   },
   {
-    "rank": 524,
+    "rank": 547,
     "user_id": "pC3e4WrieGq5",
     "player_name": "Aran Keating",
     "total_points": 2.7,
@@ -13530,7 +14051,7 @@
     "included_override": false
   },
   {
-    "rank": 524,
+    "rank": 547,
     "user_id": "juHJpMyAwPcp",
     "player_name": "Jim Fitzgerald",
     "total_points": 2.7,
@@ -13553,7 +14074,7 @@
     "included_override": false
   },
   {
-    "rank": 526,
+    "rank": 549,
     "user_id": "XWPHDE0RG6",
     "player_name": "Chris Tyndall",
     "total_points": 2.632,
@@ -13576,7 +14097,7 @@
     "included_override": false
   },
   {
-    "rank": 526,
+    "rank": 549,
     "user_id": "BJI7ikUiyC9M",
     "player_name": "Jan O Longphuirt",
     "total_points": 2.632,
@@ -13599,7 +14120,7 @@
     "included_override": false
   },
   {
-    "rank": 528,
+    "rank": 551,
     "user_id": "VsSvRUGCFu",
     "player_name": "Aaron Leonard",
     "total_points": 2.571,
@@ -13622,7 +14143,7 @@
     "included_override": false
   },
   {
-    "rank": 529,
+    "rank": 552,
     "user_id": "bxmqGemfL73l",
     "player_name": "Jacob O'Brien",
     "total_points": 2.5,
@@ -13645,7 +14166,7 @@
     "included_override": false
   },
   {
-    "rank": 529,
+    "rank": 552,
     "user_id": "CUiFjZxH3Dy7",
     "player_name": "Joseph Jones-Vermillion",
     "total_points": 2.5,
@@ -13668,7 +14189,7 @@
     "included_override": false
   },
   {
-    "rank": 531,
+    "rank": 554,
     "user_id": "JyZnIW2fWNnU",
     "player_name": "Lewis Burgess",
     "total_points": 2.455,
@@ -13691,7 +14212,7 @@
     "included_override": false
   },
   {
-    "rank": 532,
+    "rank": 555,
     "user_id": "ofXrgsZ7QFAQ",
     "player_name": "Jack Canty",
     "total_points": 2.348,
@@ -13714,7 +14235,7 @@
     "included_override": false
   },
   {
-    "rank": 533,
+    "rank": 556,
     "user_id": "3w4Ao4N5aIYm",
     "player_name": "Ronan Murphy",
     "total_points": 2.326,
@@ -13737,7 +14258,7 @@
     "included_override": false
   },
   {
-    "rank": 534,
+    "rank": 557,
     "user_id": "37U6X8YVWW",
     "player_name": "chris Thompson",
     "total_points": 2.143,
@@ -13760,7 +14281,7 @@
     "included_override": false
   },
   {
-    "rank": 534,
+    "rank": 557,
     "user_id": "ms02ql6v4peY",
     "player_name": "Rowan Sheridan",
     "total_points": 2.143,
@@ -13783,7 +14304,7 @@
     "included_override": false
   },
   {
-    "rank": 536,
+    "rank": 559,
     "user_id": "G0T5n8kYBFMK",
     "player_name": "evin nelson",
     "total_points": 2.128,
@@ -13806,7 +14327,7 @@
     "included_override": false
   },
   {
-    "rank": 537,
+    "rank": 560,
     "user_id": "zRinOsErEhdr",
     "player_name": "Antoin Martin",
     "total_points": 2.083,
@@ -13829,7 +14350,7 @@
     "included_override": false
   },
   {
-    "rank": 538,
+    "rank": 561,
     "user_id": "97wVFODoOtrx",
     "player_name": "Luis Hayes",
     "total_points": 2.041,
@@ -13852,7 +14373,7 @@
     "included_override": false
   },
   {
-    "rank": 539,
+    "rank": 562,
     "user_id": "6FzkIQg4KjpB",
     "player_name": "donal mckearney",
     "total_points": 1.754,
